@@ -1,0 +1,1750 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Imperativ в немецком по-русски: три формы, две мины, вежливость, ошибки и 10 упражнений с озвучкой.">
+<meta property="og:title" content="Imperativ: Komm, Gib, Sei">
+<meta property="og:description" content="Imperativ в немецком по-русски: три формы, две мины, вежливость, ошибки и 10 упражнений с озвучкой.">
+<meta name="theme-color" content="#F7F1F9">
+<link rel="icon" href="media/logo.webp">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}</style>
+<title>Imperativ: Komm, Gib, Sei</title>
+<link rel="preload" href="assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/tinos-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face { font-family: 'Inter'; font-style: normal; font-weight: 300 800; font-display: swap; src: url(assets/fonts/inter-cyrillic.woff2) format('woff2'); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 300 800; font-display: swap; src: url(assets/fonts/inter-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Tinos'; font-style: italic; font-weight: 700; font-display: swap; src: url(assets/fonts/tinos-cyrillic.woff2) format('woff2'); unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: 'Tinos'; font-style: italic; font-weight: 700; font-display: swap; src: url(assets/fonts/tinos-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+</style>
+<script defer src="assets/gsap-bundle.min.js"></script>
+
+<style>
+:root{
+  color-scheme:light;
+  --bg:#F7F1F9; --card:#FFFFFF; --ink:#141414; --ink2:#3A363B; --mute:#958F96; --line:#E7DDEA;
+  --lil:#E6BBF2; --lil2:#D79BEA; --lil3:#F1DDF7; --org:#E34A21; --lime:#F0FF7C; --lime2:#E2F76C; --sky:#73B1F7; --blue:#1F63C9;
+  --f:"Inter",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --s:"Times New Roman","Tinos",Times,serif;
+  --r:28px; --gut:18px;
+}
+@media (min-width:760px){:root{--gut:32px}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.5 var(--f);-webkit-font-smoothing:antialiased;overflow-x:clip}
+main{overflow-x:clip;position:relative}
+img,video,svg{max-width:100%;display:block}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--org);outline-offset:3px;border-radius:10px}
+p,li,h1,h2,h3{hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
+[lang="de"],.t1,.h,.h3{hyphens:manual;-webkit-hyphens:manual}
+.ic{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:-.14em}
+
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:var(--gut);position:relative}
+section{position:relative;padding-block:56px;scroll-margin-top:70px}
+@media (min-width:760px){section{padding-block:96px}}
+
+/* ---------- type ---------- */
+.t1{font:700 clamp(40px,11.4vw,112px)/.96 var(--f);letter-spacing:-.05em;margin:0;text-wrap:balance}
+.h{font:700 clamp(34px,9vw,80px)/1 var(--f);letter-spacing:-.045em;margin:0;text-wrap:balance}
+.h.s{font-size:clamp(28px,7vw,56px)}
+.h3{font:700 clamp(22px,5.6vw,32px)/1.1 var(--f);letter-spacing:-.03em;margin:0}
+.t1 em,.h em,.h3 em,.p em{font-family:var(--s);font-style:italic;font-weight:700;letter-spacing:-.02em}
+.tlil{color:var(--lil2)} .torg{color:var(--org)}
+.p{font:400 clamp(17px,4.4vw,22px)/1.4 var(--f);color:var(--mute);letter-spacing:-.015em;margin:18px 0 0;max-width:62ch}
+.p b{color:var(--ink);font-weight:600}
+.p.sm{font-size:clamp(15px,3.9vw,18px)}
+.small{font-size:14px;color:var(--mute);line-height:1.45}
+.n{display:inline-block;background:var(--lime);color:var(--ink);font-weight:700;padding:0 .32em;border-radius:999px;line-height:1.25;letter-spacing:-.01em}
+.head{display:grid;gap:4px;margin-bottom:28px}
+@media (min-width:960px){.head.split{grid-template-columns:1.1fr .9fr;align-items:end;gap:48px}.head.split .p{margin:0}}
+
+/* ---------- grammar colors (одинаково по всему сайту) ---------- */
+.e{color:var(--org);font-style:normal;font-weight:700}
+.v{background:var(--lime);color:var(--ink);font-style:normal;border-radius:6px;padding:0 .08em;box-shadow:0 0 0 1px #C9DA3D inset}
+.pr{background:var(--lil);color:var(--ink);font-style:normal;border-radius:8px;padding:0 .18em}
+.a{color:var(--blue);font-style:normal;font-weight:700;position:relative;white-space:nowrap}
+.a::after{content:attr(data-c);font:700 .46em/1 var(--f);letter-spacing:.02em;vertical-align:super;margin-left:.12em;color:var(--blue);opacity:.8}
+.pf{text-decoration:underline;text-decoration-color:var(--org);text-decoration-thickness:2px;text-underline-offset:.18em;font-style:normal}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.legend span{display:inline-flex;align-items:center;gap:8px;background:var(--card);border-radius:999px;padding:8px 14px;font-size:14px;color:var(--ink2)}
+.legend i{font-size:16px}
+
+/* ---------- pills, buttons, stickers ---------- */
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;background:var(--lil);color:var(--ink);font:500 15px/1 var(--f);transition:background-color .25s,translate .25s,box-shadow .25s;text-align:center}
+.pill.lime{background:var(--lime)} .pill.white{background:#fff} .pill.ink{background:var(--ink);color:#fff}
+.pill:hover{background:var(--lil2);translate:0 -2px}
+.pill.lime:hover{background:var(--lime2)} .pill.white:hover{background:var(--lil3)} .pill.ink:hover{background:#3a3a3a}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;background:var(--ink);color:#fff;font:600 16px/1 var(--f);letter-spacing:-.01em;transition:background-color .25s,translate .25s,box-shadow .25s,color .25s;text-align:center}
+.btn:hover{background:var(--org);translate:0 -2px}
+.btn.lime{background:var(--lime);color:var(--ink)} .btn.lime:hover{background:var(--ink);color:var(--lime)}
+.btn.org{background:var(--org);color:#fff} .btn.org:hover{background:var(--ink)}
+.btn.out{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)} .btn.out:hover{background:var(--ink);color:#fff}
+.btn.big{min-height:62px;font-size:18px;padding:0 32px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.stk{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;font:600 clamp(15px,4vw,19px)/1 var(--f);white-space:nowrap}
+.stk.o{background:var(--org);color:#fff} .stk.l{background:var(--lime)} .stk.pp{background:var(--lil)}
+
+/* ---------- cards ---------- */
+.card{background:var(--card);border-radius:var(--r);padding:22px;position:relative;transition:translate .3s,box-shadow .3s}
+@media (min-width:760px){.card{padding:30px}}
+.card.hov:hover,.g2>.card:hover,.g3>.card:hover,.g4>.card:hover{translate:0 -4px;box-shadow:0 14px 30px -18px rgba(60,20,70,.35)}
+.card.lil{background:var(--lil)} .card.lime{background:var(--lime)} .card.org{background:var(--org);color:#fff} .card.ink{background:var(--ink);color:#fff} .card.sky{background:var(--sky)}
+.num{position:absolute;top:18px;right:20px;min-width:48px;height:34px;display:grid;place-items:center;border-radius:999px;background:var(--bg);font:600 14px/1 var(--f);color:var(--ink2)}
+.g2,.g3,.g4{display:grid;gap:14px}
+@media (min-width:760px){.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(2,1fr)}.g4{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1100px){.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}}
+.kind{display:inline-flex;align-items:center;gap:8px;font:600 15px/1 var(--f);margin-bottom:14px}
+.kind .dot{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:17px}
+
+/* ---------- example with voice ---------- */
+.ex{display:flex;gap:12px;align-items:flex-start;margin-top:14px}
+.ex .de{font:600 clamp(19px,5vw,24px)/1.25 var(--f);letter-spacing:-.02em;margin:0;color:var(--ink)}
+.ex .ru{margin:4px 0 0;color:var(--mute);font-size:15px;line-height:1.4}
+.ex .ru i{font-style:normal;color:var(--ink2)}
+.say{flex:none;width:44px;height:44px;border-radius:50%;background:var(--lil);display:grid;place-items:center;transition:background-color .2s,translate .2s}
+.say svg{width:19px;height:19px;color:var(--ink)}
+.say:hover{background:var(--lil2);translate:0 -2px}
+.say.on{background:var(--org)} .say.on svg{color:#fff}
+.card.lil .say{background:#fff} .card.lil .say:hover{background:var(--lime)}
+.card.lime .say{background:#fff} .card.lime .say:hover{background:var(--lil)}
+.no-tts .say{display:none}
+
+/* ---------- topbar ---------- */
+.top{position:sticky;top:0;z-index:50;background:var(--bg)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font:700 19px/1 var(--f);letter-spacing:-.03em;padding:6px 8px 6px 0;border-radius:12px;transition:color .2s}
+.brand:hover{color:var(--org)}
+.brand img{width:30px;height:30px;border-radius:50%}
+.top .acts{display:flex;gap:8px;align-items:center}
+.top .pill{min-height:40px;padding:0 16px;font-size:14px}
+.top .pill{white-space:nowrap}
+@media (max-width:419px){.top .lbl{display:none}#menuBtn{width:44px;padding:0}}
+.top .link{display:none;font:500 15px/1 var(--f);text-decoration:underline;text-underline-offset:4px;padding:10px 4px;border-radius:8px;transition:color .2s}
+.top .link:hover{color:var(--org)}
+@media (min-width:760px){.top .link{display:inline-block}}
+.prog{height:3px;background:var(--org);transform-origin:0 50%;transform:scaleX(0)}
+.menu{position:fixed;inset:0;z-index:80;background:rgba(20,20,20,.35);display:none;align-items:flex-start;justify-content:center;padding:12px}
+.menu.open{display:flex}
+.menu .box{background:var(--bg);border-radius:var(--r);width:min(760px,100%);padding:18px;max-height:calc(100vh - 24px);overflow:auto}
+.menu .mh{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.menu .mh b{font:700 22px/1 var(--f);letter-spacing:-.03em}
+.xbtn{width:44px;height:44px;border-radius:50%;background:#fff;display:grid;place-items:center;transition:background-color .2s}
+.xbtn:hover{background:var(--lil)} .xbtn svg{width:20px;height:20px}
+.menu ol{list-style:none;margin:0;padding:0;display:grid;gap:8px;grid-template-columns:1fr}
+@media (min-width:560px){.menu ol{grid-template-columns:1fr 1fr}}
+.menu a{display:flex;gap:12px;align-items:center;background:#fff;border-radius:18px;padding:14px 16px;font-weight:500;transition:background-color .2s}
+.menu a:hover{background:var(--lime)}
+.menu a span{width:30px;height:30px;border-radius:50%;background:var(--lil);display:grid;place-items:center;font:600 13px/1 var(--f);flex:none}
+.menu a.cur span{background:var(--org);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{padding-top:28px}
+.hero .grid{display:grid;gap:30px}
+@media (min-width:980px){.hero .grid{grid-template-columns:1.35fr .65fr;align-items:center;gap:40px}.hero .t1{font-size:clamp(56px,6.6vw,100px)}}
+.hero .stks{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.hero .stks .stk:nth-child(1){transform:rotate(-4deg)} .hero .stks .stk:nth-child(2){transform:rotate(3deg)} .hero .stks .stk:nth-child(3){transform:rotate(-2deg)}
+.hero .cta{margin-top:30px}
+.circles{position:relative;width:100%;max-width:560px;aspect-ratio:1/1.05;margin-inline:auto}
+.circ{position:absolute;width:50%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;text-align:center;transition:translate .3s}
+.circ:hover{translate:0 -6px}
+.circ b{font:700 clamp(36px,11vw,76px)/1 var(--f);letter-spacing:-.05em;display:block}
+.circ small{display:block;font:italic 700 clamp(17px,4.6vw,24px)/1.1 var(--s);margin-top:6px}
+.circ .say{position:absolute;bottom:13%;left:50%;margin-left:-22px;background:rgba(255,255,255,.75)}
+.circ.c1{background:var(--lil);left:0;top:0}
+.circ.c2{background:var(--org);color:#fff;right:0;top:18%}
+.circ.c2 .say{left:auto;right:12%;margin-left:0}
+.circ.c3{background:var(--lime);left:25%;top:46%}
+.circ.c2 .say svg{color:var(--ink)}
+
+/* ---------- ribbon ---------- */
+.ribbon{position:relative;height:clamp(110px,22vw,220px);margin-block:-10px;pointer-events:none}
+.ribbon svg{position:absolute;left:-4%;width:108%;height:100%;overflow:visible}
+.ribbon text{font:700 30px var(--f);letter-spacing:-.02em}
+
+/* ---------- section 'what' ---------- */
+.ex-card .ru small{display:block;margin-top:6px;font-size:14px;color:var(--mute)}
+
+/* ---------- signs (flip) ---------- */
+.signs{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+@media (min-width:900px){.signs{grid-template-columns:repeat(3,1fr)}}
+.flip{perspective:900px;text-align:left;min-height:150px;display:block;width:100%}
+.flip .in{position:relative;display:block;height:100%;min-height:150px;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.flip.on .in{transform:rotateY(180deg)}
+.flip .f1,.flip .f2{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;padding:16px;display:flex;flex-direction:column;justify-content:space-between;transition:box-shadow .25s}
+.flip:hover .f1,.flip:hover .f2{box-shadow:0 12px 26px -16px rgba(60,20,70,.45)}
+.flip .f1{background:#fff}
+.flip .f2{background:var(--ink);color:#fff;transform:rotateY(180deg)}
+.flip .f1 b{font:700 clamp(17px,4.6vw,22px)/1.15 var(--f);letter-spacing:-.02em}
+.flip .f2 b{font:600 16px/1.3 var(--f)}
+.flip .f2 small{color:#cfc7d1;font-size:13px;line-height:1.35}
+.flip .hint{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--mute)}
+.flip .f1 .tag{align-self:flex-start;font-size:12px;font-weight:600;background:var(--lil);border-radius:999px;padding:5px 10px}
+.flip.sign .f1{background:#1F4E9C;color:#fff}
+.flip.sign .f1 .hint{color:#b9cdf0}
+.flip.sign .f1 .tag{background:#fff;color:#1F4E9C}
+
+/* ---------- machine ---------- */
+.mach{background:var(--lil);border-radius:var(--r);padding:18px;display:grid;gap:16px}
+@media (min-width:760px){.mach{padding:30px}}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tab{min-height:44px;padding:0 18px;border-radius:999px;background:rgba(255,255,255,.6);font:600 15px/1 var(--f);transition:background-color .2s,translate .2s}
+.tab:hover{background:#fff;translate:0 -2px}
+.tab[aria-pressed="true"]{background:var(--ink);color:#fff}
+.tab.v2[aria-pressed="true"]{background:var(--org)}
+.stage{background:#fff;border-radius:22px;min-height:190px;padding:18px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.blocks{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;min-height:76px}
+.blk{display:inline-flex;align-items:center;justify-content:center;min-height:54px;min-width:44px;padding:0 12px;border-radius:14px;background:var(--bg);font:700 clamp(22px,6vw,40px)/1 var(--f);letter-spacing:-.03em}
+@media (min-width:760px){.blk{min-height:64px;padding:0 18px;border-radius:16px}}
+.blk.e{background:#FDE3DB;color:var(--org)}
+.blk.v{background:var(--lime);box-shadow:none}
+.blk.pr{background:var(--lil);border-radius:16px;padding:0 16px}
+.blk.x{text-decoration:line-through;text-decoration-thickness:4px;text-decoration-color:var(--org);opacity:.55}
+.blk.mv{outline:3px dashed var(--org);outline-offset:3px}
+.blk.bang{background:transparent;min-width:20px;padding:0 4px}
+.stage .cap{display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;text-align:center}
+.stage .cap p{margin:0;font-size:16px;color:var(--ink2)}
+.steps{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+@media (min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
+.steps li{display:flex;gap:10px;align-items:flex-start;background:rgba(255,255,255,.55);border-radius:16px;padding:12px 14px;font-size:15px;line-height:1.35;transition:background-color .3s}
+.steps li span{flex:none;width:28px;height:28px;border-radius:50%;background:#fff;display:grid;place-items:center;font:700 13px/1 var(--f)}
+.steps li.cur{background:#fff}
+.steps li.cur span{background:var(--org);color:#fff}
+.mine{display:flex;gap:10px;align-items:flex-start;background:var(--ink);color:#fff;border-radius:18px;padding:14px 16px;font-size:15px;line-height:1.4}
+.mine svg{color:var(--lime);font-size:20px;margin-top:1px}
+.mine[hidden]{display:none}
+
+/* ---------- quick check ---------- */
+.qc{display:grid;gap:12px}
+.qc .q{font:600 clamp(19px,5vw,24px)/1.25 var(--f);letter-spacing:-.02em;margin:0}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{min-height:48px;padding:0 20px;border-radius:999px;background:#fff;font:600 17px/1 var(--f);box-shadow:inset 0 0 0 1.5px var(--line);transition:background-color .2s,translate .2s,box-shadow .2s}
+.opt:hover{background:var(--lil3);translate:0 -2px}
+.opt.ok{background:var(--lime);box-shadow:none}
+.opt.bad{background:#FDE3DB;box-shadow:inset 0 0 0 1.5px var(--org)}
+.fb{border-radius:16px;padding:12px 14px;font-size:15px;line-height:1.45;background:var(--bg)}
+.fb[hidden]{display:none}
+.fb b{font-weight:700}
+.fb.okk{background:#F7FFC0} .fb.nok{background:#FDE3DB}
+
+/* ---------- table ---------- */
+.tbl{width:100%;border-collapse:separate;border-spacing:0 8px}
+.tbl th{font:600 13px/1.2 var(--f);color:var(--mute);text-align:left;padding:0 14px}
+.tbl td{background:#fff;padding:14px;font:600 18px/1.2 var(--f);letter-spacing:-.02em;vertical-align:middle}
+.tbl td:first-child{border-radius:18px 0 0 18px;font-weight:500;color:var(--ink2)}
+.tbl td:last-child{border-radius:0 18px 18px 0;width:60px}
+.tbl td.ru{font:400 15px/1.3 var(--f);color:var(--mute)}
+.tbl tr{transition:translate .25s}
+.tbl tbody tr:hover{translate:4px 0}
+.tbl tbody tr:hover td{background:var(--lil3)}
+.tbl tr.grp td{background:transparent;padding:18px 14px 4px;font:600 14px/1.2 var(--f);color:var(--org)}
+@media (max-width:759px){
+  .tbl,.tbl tbody,.tbl tr,.tbl td{display:block;width:100%}
+  .tbl thead{display:none}
+  .tbl tbody tr{background:#fff;border-radius:20px;padding:14px 16px 10px;margin-bottom:10px;display:grid;grid-template-columns:1fr 1fr;gap:2px 12px;position:relative}
+  .tbl tbody tr:hover{translate:0 -2px}
+  .tbl tbody tr:hover td{background:transparent}
+  .tbl td{background:transparent;padding:6px 0;border-radius:0!important;width:auto!important}
+  .tbl td::before{content:attr(data-l);display:block;font:500 12px/1.2 var(--f);color:var(--mute);margin-bottom:3px}
+  .tbl td:first-child{grid-column:1/-1;font:700 20px/1.2 var(--f);color:var(--ink);padding-right:54px}
+  .tbl td:first-child::before{display:none}
+  .tbl td:last-child{position:absolute;top:12px;right:12px;padding:0}
+  .tbl td:last-child::before{display:none}
+  .tbl td.ru{grid-column:1/-1}
+  .tbl tr.grp{background:transparent;padding:10px 4px 0;display:block}
+  .tbl tr.grp td{padding:0}
+  .tbl tr.grp td::before{display:none}
+  .tbl tr.grp td{position:static!important;font:600 14px/1.2 var(--f)!important;color:var(--org)!important;padding:0!important}
+}
+
+/* ---------- flip deck ---------- */
+.deck{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+@media (min-width:900px){.deck{grid-template-columns:repeat(4,1fr)}}
+.deck .flip,.deck .flip .in{min-height:132px}
+.deck .f1 b{font-size:clamp(20px,5.4vw,26px)}
+.deck .f2 b{font:700 clamp(24px,6.4vw,32px)/1.1 var(--f);letter-spacing:-.03em;color:var(--lime)}
+
+/* ---------- toggles / switch ---------- */
+.seg{display:inline-flex;background:#fff;border-radius:999px;padding:5px;gap:4px;flex-wrap:wrap}
+.seg button{min-height:42px;padding:0 18px;border-radius:999px;font:600 15px/1 var(--f);transition:background-color .2s}
+.seg button:hover{background:var(--lil3)}
+.seg button[aria-pressed="true"]{background:var(--ink);color:#fff}
+
+/* ---------- signs board (infinitive) ---------- */
+.board{display:grid;gap:12px;grid-template-columns:1fr}
+@media (min-width:640px){.board{grid-template-columns:1fr 1fr}}
+@media (min-width:1100px){.board{grid-template-columns:repeat(3,1fr)}}
+.plate{border-radius:22px;padding:18px;display:flex;gap:14px;align-items:flex-start;transition:translate .3s,box-shadow .3s}
+.plate:hover{translate:0 -4px;box-shadow:0 14px 30px -18px rgba(60,20,70,.4)}
+.plate .ico{flex:none;width:52px;height:52px;border-radius:14px;background:rgba(255,255,255,.18);display:grid;place-items:center;font-size:26px}
+.plate.b1{background:#1F4E9C;color:#fff} .plate.b2{background:var(--org);color:#fff} .plate.b3{background:var(--ink);color:#fff}
+.plate .de{color:inherit}
+.plate .ex{margin-top:0}
+.plate .ru{color:rgba(255,255,255,.75)!important}
+.plate .say{background:rgba(255,255,255,.9)}
+.plate .a,.plate .a::after{color:#fff}
+.plate .a{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.15em}
+
+/* ---------- politeness meter ---------- */
+.pol{display:grid;gap:18px}
+@media (min-width:980px){.pol{grid-template-columns:1.1fr .9fr;align-items:stretch}}
+.pol .out{background:#fff;border-radius:var(--r);padding:22px;display:flex;flex-direction:column;justify-content:space-between;gap:18px;min-height:250px}
+.pol .lvl{font:600 13px/1 var(--f);color:var(--mute)}
+.pol .de{font:700 clamp(24px,6.4vw,40px)/1.12 var(--f);letter-spacing:-.03em;margin:8px 0 0}
+.pol .ru{margin:10px 0 0;color:var(--mute);font-size:16px}
+.meter{height:14px;background:var(--bg);border-radius:999px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--org);border-radius:999px;transform-origin:0 50%;transition:transform .45s cubic-bezier(.2,.8,.2,1),background-color .3s}
+.range{width:100%;accent-color:var(--org);height:44px;cursor:pointer}
+.rl{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
+.parts{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+.parts .card{padding:16px}
+.parts b{font:700 22px/1 var(--f);letter-spacing:-.02em}
+.parts p{margin:6px 0 0;font-size:14px;color:var(--mute);line-height:1.4}
+
+/* ---------- compare (errors) ---------- */
+.cmp{background:#fff;border-radius:var(--r);padding:18px;display:grid;gap:14px}
+@media (min-width:760px){.cmp{padding:30px}}
+.cmp .lane{display:grid;gap:8px}
+.cmp .lb{display:flex;gap:8px;align-items:center;font:600 13px/1 var(--f);color:var(--mute)}
+.cmp .lb i{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:14px}
+.cmp .bl{display:flex;flex-wrap:wrap;gap:6px}
+.cmp .bl span{display:inline-flex;align-items:center;min-height:46px;padding:0 14px;border-radius:14px;font:700 clamp(18px,5vw,24px)/1 var(--f);letter-spacing:-.02em;background:var(--bg)}
+.cmp .ruL span{background:var(--lil3);font-weight:600}
+.cmp .bad span{background:#FDE3DB}
+.cmp .bad span.hit{background:var(--org);color:#fff}
+.cmp .good span{background:#F7FFC0}
+.cmp .good span.hit{background:var(--lime)}
+.cmp .why{background:var(--bg);border-radius:16px;padding:14px;font-size:15px;line-height:1.45;margin:0}
+.cmp .nav{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.cmp .nav button{width:44px;height:44px;border-radius:50%;background:var(--bg);font:700 15px/1 var(--f);transition:background-color .2s,translate .2s}
+.cmp .nav button:hover{background:var(--lil);translate:0 -2px}
+.cmp .nav button[aria-pressed="true"]{background:var(--ink);color:#fff}
+
+/* ---------- cheat ---------- */
+.cheat{display:grid;gap:12px}
+@media (min-width:900px){.cheat{grid-template-columns:repeat(3,1fr)}}
+.cheat .card .big{font:700 clamp(28px,7vw,40px)/1.05 var(--f);letter-spacing:-.04em;margin:10px 0 6px}
+.cheat .card p{margin:6px 0 0;font-size:15px;line-height:1.45;color:var(--ink2)}
+.cheat .card.ink p{color:#d7d0d9}
+
+/* ---------- exercises ---------- */
+.score{position:sticky;top:76px;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--ink);color:#fff;border-radius:999px;padding:8px 8px 8px 20px;margin-bottom:14px}
+.score b{font-weight:700}
+.score .n{font-size:15px}
+.xlist{display:grid;gap:12px;align-items:start}
+@media (min-width:980px){.xlist{grid-template-columns:1fr 1fr}}
+.xc{background:#fff;border-radius:var(--r);padding:20px;display:grid;gap:14px;transition:box-shadow .3s,translate .3s}
+.xc:hover{box-shadow:0 14px 30px -20px rgba(60,20,70,.35)}
+@media (min-width:760px){.xc{padding:28px}}
+.xc .top2{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.xc .type{font:600 13px/1 var(--f);background:var(--lil3);border-radius:999px;padding:8px 12px}
+.xc .nb{font:700 14px/1 var(--f);color:var(--mute)}
+.xc .q{font:600 clamp(19px,5vw,24px)/1.3 var(--f);letter-spacing:-.02em;margin:0}
+.xc .q small{display:block;font:400 15px/1.4 var(--f);color:var(--mute);margin-top:6px;letter-spacing:0}
+.inp{display:flex;gap:8px;flex-wrap:wrap}
+.inp input{flex:1 1 180px;min-height:52px;border-radius:999px;border:1.5px solid var(--line);padding:0 20px;font:600 18px/1 var(--f);background:var(--bg);color:var(--ink)}
+.inp input:focus{outline:none;border-color:var(--ink)}
+.pool,.ans{display:flex;flex-wrap:wrap;gap:8px;min-height:54px;align-items:center}
+.ans{background:var(--bg);border-radius:18px;padding:8px;border:1.5px dashed var(--lil2)}
+.ans:empty::before{content:"Нажимай на слова по порядку";color:var(--mute);font-size:14px;padding-left:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:14px;background:var(--lil);font:600 17px/1 var(--f);transition:background-color .2s,translate .2s}
+.chip:hover{background:var(--lil2);translate:0 -2px}
+.ans .chip{background:#fff;box-shadow:inset 0 0 0 1.5px var(--line)}
+.ans .chip:hover{background:#FDE3DB}
+.finish[hidden]{display:none}
+.finish{background:var(--ink);color:#fff;border-radius:var(--r);padding:24px;display:grid;gap:12px;margin-top:14px}
+.finish .big{font:700 clamp(40px,11vw,72px)/1 var(--f);letter-spacing:-.05em}
+.finish p{margin:0;color:#d7d0d9}
+
+/* ---------- final (no ad) ---------- */
+.final{background:var(--ink);color:#fff;border-radius:var(--r);padding:28px;display:grid;gap:14px}
+@media (min-width:760px){.final{padding:48px}}
+.final .h{color:#fff}
+.final .p{color:#cfc7d1}
+.final .p b{color:#fff}
+
+/* ---------- ad ---------- */
+.bridge{background:var(--lime);border-radius:var(--r);padding:24px;display:grid;gap:10px}
+@media (min-width:760px){.bridge{padding:40px}}
+.bridge .h{font-size:clamp(28px,7.6vw,60px)}
+.bridge .h .tm{display:inline-block;background:var(--ink);color:var(--lime);border-radius:999px;padding:0 .3em}
+.story{display:grid;gap:18px}
+@media (min-width:980px){.story{grid-template-columns:1fr 1fr;align-items:start;gap:28px}}
+.story .txt .p:first-child{margin-top:0}
+.les{background:#fff;border-radius:var(--r);padding:18px;display:grid;gap:12px}
+@media (min-width:760px){.les{padding:26px}}
+.les .lh{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.les .lh b{font:700 18px/1.2 var(--f);letter-spacing:-.02em}
+.les ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.les li{display:flex;gap:10px;align-items:center;background:var(--bg);border-radius:16px;padding:10px 12px;transition:background-color .25s}
+.les li:hover{background:var(--lil3)}
+.les li .de{font:600 16px/1.3 var(--f);margin:0}
+.les li .ru{margin:3px 0 0;font-size:14px;color:var(--ink2);line-height:1.35}
+.les li .ru.q{color:var(--mute);letter-spacing:.2em}
+.les .meterrow{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px}
+.stats{display:grid;gap:12px;grid-template-columns:1fr}
+@media (min-width:760px){.stats{grid-template-columns:repeat(3,1fr)}}
+.stat{border-radius:var(--r);padding:22px;display:grid;gap:6px;transition:translate .3s,box-shadow .3s}
+.stat:hover{translate:0 -4px;box-shadow:0 14px 30px -18px rgba(60,20,70,.35)}
+.stat .big{font:700 clamp(54px,14vw,96px)/1 var(--f);letter-spacing:-.06em;text-align:center}
+.stat p{margin:0;text-align:center;font-size:16px;line-height:1.35}
+@media (min-width:760px){.stat .big{font-size:clamp(46px,6.2vw,92px)}}
+.stat.s1{background:var(--lil)} .stat.s2{background:var(--lime)} .stat.s3{background:var(--org);color:#fff}
+.inside{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+@media (min-width:900px){.inside{grid-template-columns:repeat(4,1fr)}}
+.inside .card{padding:18px;display:grid;gap:10px;align-content:start}
+.inside .card svg{font-size:26px}
+.inside .card b{font:700 18px/1.15 var(--f);letter-spacing:-.02em}
+.inside .card p{margin:0;font-size:14px;color:var(--mute);line-height:1.4}
+.lvls{background:#fff;border-radius:var(--r);padding:18px 14px 14px}
+@media (min-width:760px){.lvls{padding:30px}}
+.bars{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;align-items:end;height:220px}
+@media (min-width:760px){.bars{gap:12px;height:280px}}
+.bar{display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;height:100%;gap:6px}
+.bar .col{border-radius:14px 14px 8px 8px;background:var(--lil);transform-origin:50% 100%;position:relative;display:flex;align-items:flex-start;justify-content:center;padding-top:8px;transition:background-color .25s}
+.bar:hover .col{background:var(--lil2)}
+.bar.b .col{background:var(--org)} .bar.b:hover .col{background:#c93d17}
+.bar .col i{font-size:16px;color:var(--ink)}
+.bar.b .col i{color:#fff}
+.bar b{text-align:center;font:700 clamp(15px,4vw,20px)/1 var(--f)}
+.brk{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:12px}
+@media (min-width:760px){.brk{gap:12px}}
+.brk span{text-align:center;white-space:nowrap;border-radius:999px;padding:10px 8px;font:600 clamp(12px,3.4vw,15px)/1.2 var(--f)}
+.brk span:first-child{background:var(--lil3)} .brk span:last-child{background:#FDE3DB}
+.lvnote{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:12px;font-size:14px;color:var(--mute)}
+.lvnote i{display:inline-block;width:14px;height:14px;border-radius:4px;background:var(--lime);box-shadow:inset 0 0 0 1px #C9DA3D}
+
+/* browser frames + gallery */
+.gal{display:grid;gap:14px;grid-template-columns:1fr}
+@media (min-width:760px){.gal{grid-template-columns:1fr 1fr}}
+@media (min-width:1100px){.gal.three{grid-template-columns:repeat(3,1fr)}}
+.shot{display:grid;gap:10px;align-content:start}
+.shot .cap{font-size:15px;line-height:1.4;color:var(--mute);margin:0}
+.shot .cap b{color:var(--ink);font-weight:600}
+.browser{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 0 0 1px var(--line);transition:translate .3s,box-shadow .3s}
+.shot:hover .browser{translate:0 -4px;box-shadow:0 0 0 1px var(--line),0 18px 34px -20px rgba(60,20,70,.45)}
+.browser .bar2{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#F2ECF4;border-bottom:1px solid var(--line)}
+.browser .bar2 i{width:10px;height:10px;border-radius:50%;background:#E0D3E4}
+.browser .bar2 i:nth-child(1){background:#FF6159}.browser .bar2 i:nth-child(2){background:#FFBD2E}.browser .bar2 i:nth-child(3){background:#28C941}
+.browser .bar2 span{flex:1;margin-left:8px;background:#fff;border-radius:8px;padding:4px 10px;font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.browser img{width:100%;height:auto}
+.mock{border-radius:var(--r);overflow:hidden;display:grid;place-items:center;padding:clamp(14px,4vw,40px);transition:translate .3s}
+.mock:hover{translate:0 -4px}
+.mock img{width:100%;height:auto;border-radius:14px}
+.mock.lime{background:var(--lime)} .mock.org{background:var(--org)} .mock.sky{background:var(--sky)} .mock.lil{background:var(--lil)} .mock.grey{background:#ECECEC}
+.feat{display:grid;gap:14px}
+@media (min-width:980px){.feat{grid-template-columns:1.2fr .8fr;align-items:center;gap:30px}}
+.list{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.list li{display:flex;gap:12px;align-items:flex-start;background:#fff;border-radius:18px;padding:14px 16px;font-size:16px;line-height:1.4;transition:translate .25s,background-color .25s}
+.list li:hover{translate:4px 0;background:var(--lil3)}
+.list li svg{flex:none;font-size:22px;color:var(--org);margin-top:1px}
+.list li b{font-weight:600}
+.review{background:#fff;border-radius:var(--r);padding:18px;display:grid;gap:12px;transition:translate .3s}
+.review:hover{translate:0 -4px}
+.review img{border-radius:14px;width:100%;height:auto}
+.review .who{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--mute)}
+.review .who i{font-size:18px;color:var(--org)}
+.exams{display:grid;gap:12px}
+@media (min-width:900px){.exams{grid-template-columns:repeat(3,1fr)}}
+.exm{border-radius:var(--r);padding:22px;display:grid;gap:8px;transition:translate .3s,box-shadow .3s}
+.exm:hover{translate:0 -4px;box-shadow:0 14px 30px -18px rgba(60,20,70,.35)}
+.exm .nm{font:700 clamp(30px,8vw,44px)/1 var(--f);letter-spacing:-.04em}
+.exm .big{font:700 clamp(48px,12vw,80px)/1 var(--f);letter-spacing:-.06em;text-align:center;margin-top:6px}
+.exm p{margin:0;font-size:15px;text-align:center}
+.exm.x1{background:var(--lil)} .exm.x2{background:var(--lime)} .exm.x3{background:var(--sky)}
+.mods{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+@media (min-width:900px){.mods{grid-template-columns:repeat(4,1fr)}}
+.mod{background:#fff;border-radius:22px;padding:16px;display:grid;gap:8px;transition:translate .3s,background-color .3s}
+.mod:hover{translate:0 -4px;background:var(--lil3)}
+.mod b{font:700 22px/1 var(--f);letter-spacing:-.03em}
+.mod p{margin:0;font-size:14px;color:var(--mute);line-height:1.4}
+.mod svg{font-size:24px;color:var(--org)}
+.pcount{display:grid;gap:10px;grid-template-columns:repeat(3,1fr)}
+.pcount div{background:var(--ink);color:#fff;border-radius:22px;padding:16px 8px;text-align:center;transition:translate .3s}
+.pcount div:hover{translate:0 -4px}
+.pcount b{display:block;font:700 clamp(30px,8vw,52px)/1 var(--f);letter-spacing:-.05em;color:var(--lime)}
+.pcount span{display:block;margin-top:6px;font-size:13px;color:#d7d0d9;line-height:1.3}
+.phonebox{display:grid;gap:18px}
+@media (min-width:900px){.phonebox{grid-template-columns:.8fr 1.2fr;align-items:center;gap:36px}}
+.phone{width:min(280px,72vw);margin-inline:auto;border-radius:44px;background:var(--ink);padding:10px;box-shadow:0 30px 50px -30px rgba(40,10,50,.6)}
+.phone video{width:100%;height:auto;aspect-ratio:400/712;border-radius:34px;background:#222}
+.err{background:#fff;border-radius:var(--r);padding:18px;display:grid;gap:12px;position:relative;overflow:hidden}
+@media (min-width:760px){.err{padding:28px}}
+.err .qz{background:var(--bg);border-radius:18px;padding:14px;display:grid;gap:10px}
+.err .qz p{margin:0;font:600 18px/1.3 var(--f)}
+.err .qz .opts .opt{min-height:42px;font-size:16px;pointer-events:none;display:inline-flex;align-items:center;justify-content:center}
+.err .box{border-radius:18px;border:1.5px dashed var(--org);padding:12px;display:grid;gap:8px;min-height:96px}
+.err .box .hd{display:flex;justify-content:space-between;align-items:center;font:700 16px/1 var(--f)}
+.err .box .hd span{background:var(--org);color:#fff;border-radius:999px;min-width:34px;height:28px;display:grid;place-items:center;font-size:14px}
+.err .mini{background:#FDE3DB;border-radius:12px;padding:10px 12px;font-size:14px;font-weight:600;display:flex;justify-content:space-between;gap:8px}
+.err .mini.fixed{background:#F7FFC0}
+.gem{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+@media (min-width:900px){.gem{grid-template-columns:repeat(5,1fr)}}
+.gem div{background:#fff;border-radius:20px;padding:14px;font-size:14px;line-height:1.4;color:var(--ink2);transition:translate .3s}
+.gem div:hover{translate:0 -3px}
+.gem b{display:block;font:700 18px/1.1 var(--f);color:var(--ink);margin-bottom:6px;letter-spacing:-.02em}
+.night{display:grid;gap:10px;counter-reset:n}
+@media (min-width:900px){.night{grid-template-columns:repeat(5,1fr)}}
+.night li{list-style:none;background:var(--lil);border-radius:22px;padding:16px;display:grid;gap:8px;align-content:start;transition:translate .3s,background-color .3s}
+.night li:hover{translate:0 -4px;background:var(--lil2)}
+.night li::before{counter-increment:n;content:"0" counter(n) "/";font:700 26px/1 var(--f);letter-spacing:-.03em}
+.night li p{margin:0;font-size:15px;line-height:1.4}
+.night{padding:0;margin:0}
+.prices{display:grid;gap:12px}
+@media (min-width:980px){.prices{grid-template-columns:1fr 1.2fr 1fr;align-items:stretch}}
+.price{background:#fff;border-radius:var(--r);padding:24px;display:grid;gap:10px;align-content:start;transition:translate .3s,box-shadow .3s}
+.price:hover{translate:0 -4px;box-shadow:0 18px 34px -20px rgba(60,20,70,.4)}
+.price.best{background:var(--ink);color:#fff}
+.price .nm{font:700 24px/1.1 var(--f);letter-spacing:-.03em}
+.price .cost{font:700 clamp(56px,14vw,84px)/1 var(--f);letter-spacing:-.06em;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.price .cost s{font-size:.4em;color:var(--mute);font-weight:600;letter-spacing:-.02em}
+.price ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:15px;line-height:1.4}
+.price li{display:flex;gap:8px;align-items:flex-start}
+.price li svg{color:var(--org);margin-top:3px}
+.price.best li svg{color:var(--lime)}
+.price .btn{margin-top:8px;width:100%}
+.price .flag{justify-self:start;background:var(--lime);color:var(--ink);border-radius:999px;padding:8px 14px;font:700 14px/1 var(--f);transform:rotate(-3deg)}
+.faq{display:grid;gap:10px}
+.faq details{background:#fff;border-radius:22px;transition:background-color .25s}
+.faq details:hover{background:var(--lil3)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 20px;font:600 17px/1.3 var(--f)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary svg{flex:none;font-size:20px;transition:transform .3s}
+.faq details[open] summary svg{transform:rotate(45deg)}
+.faq details p{margin:0;padding:0 20px 18px;color:var(--ink2);line-height:1.5}
+.chain{background:var(--org);color:#fff;border-radius:var(--r);padding:26px;display:grid;gap:14px}
+@media (min-width:760px){.chain{padding:44px}}
+.chain .h{color:#fff}
+.chain ol{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.chain li{background:rgba(255,255,255,.14);border-radius:18px;padding:14px 16px;transition:background-color .25s}
+.chain li:hover{background:rgba(255,255,255,.24)}
+.chain .ex{margin:0}
+.chain .ex .de{color:#fff}
+.chain .ex .ru{color:#ffd9cc}
+.chain .say{background:#fff}
+.chain .p{color:#ffe3da}
+.chain .p b{color:#fff}
+.dock{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:var(--ink);color:#fff;border-radius:999px;padding:8px 8px 8px 20px;display:flex;justify-content:space-between;align-items:center;gap:10px;transform:translateY(140%);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.dock.show{transform:none}
+.dock p{margin:0;font-size:14px;line-height:1.2}
+.dock p b{display:block;font-size:20px;color:var(--lime)}
+.dock .btn{min-height:48px;padding:0 20px;font-size:15px}
+@media (min-width:760px){.dock{left:auto;right:24px;bottom:24px;width:440px}}
+
+footer{padding:40px 0 110px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition-duration:.01s!important;scroll-behavior:auto!important}
+}
+</style>
+
+</head>
+<body>
+
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="spk" viewBox="0 0 24 24"><path fill="currentColor" d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol>
+  <symbol id="i-mine" viewBox="0 0 24 24"><circle cx="11" cy="14" r="7"/><path d="m16 9 2.5-2.5M18 4.5l.8-.8M20.5 7.5l.8-.3M19.6 3.2l1 1"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="m13.5 6.5 4 4"/></symbol>
+  <symbol id="i-head" viewBox="0 0 24 24"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="5" height="7" rx="2"/><rect x="16" y="14" width="5" height="7" rx="2"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+  <symbol id="i-tg" viewBox="0 0 24 24"><path d="M21 4 3 11l6 2 2 6 3-4 5 4z"/><path d="m9 13 8-6"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24"><path d="M7 4 3 8l4 4M3 8h14M17 20l4-4-4-4M21 16H7"/></symbol>
+<symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></symbol>
+<symbol id="i-key" viewBox="0 0 24 24"><path d="m15.5 7.5 2.3 2.3a1 1 0 0 0 1.4 0l2.1-2.1a1 1 0 0 0 0-1.4L19 4"/><path d="m21 2-9.6 9.6"/><circle cx="7.5" cy="15.5" r="5.5"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+<symbol id="i-snowflake" viewBox="0 0 24 24"><path d="m10 20-1.25-2.5L6 18"/><path d="M10 4 8.75 6.5 6 6"/><path d="m14 20 1.25-2.5L18 18"/><path d="m14 4 1.25 2.5L18 6"/><path d="m17 21-3-6h-4"/><path d="m17 3-3 6 1.5 3"/><path d="M2 12h6.5L10 9"/><path d="m20 10-1.5 2 1.5 2"/><path d="M22 12h-6.5L14 15"/><path d="m4 10 1.5 2L4 14"/><path d="m7 21 3-6-1.5-3"/><path d="m7 3 3 6h4"/></symbol>
+<symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-handshake" viewBox="0 0 24 24"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+<symbol id="i-baby" viewBox="0 0 24 24"><path d="M9 12h.01"/><path d="M15 12h.01"/><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5"/><path d="M19 6.3a9 9 0 0 1 1.8 3.9 2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1"/></symbol>
+<symbol id="i-crown" viewBox="0 0 24 24"><path d="M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z"/><path d="M5 21h14"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+<symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+<symbol id="i-package" viewBox="0 0 24 24"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><path d="m3.3 7 7.703 4.734a2 2 0 0 0 1.994 0L20.7 7"/><path d="m7.5 4.27 9 5.15"/></symbol>
+<symbol id="i-house" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+<symbol id="i-hourglass" viewBox="0 0 24 24"><path d="M5 22h14"/><path d="M5 2h14"/><path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22"/><path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2"/></symbol>
+<symbol id="i-log-out" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" x2="9" y1="12" y2="12"/></symbol>
+<symbol id="i-navigation" viewBox="0 0 24 24"><polygon points="3 11 22 2 13 21 11 13 3 11"/></symbol>
+<symbol id="i-anchor" viewBox="0 0 24 24"><path d="M12 22V8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/><circle cx="12" cy="5" r="3"/></symbol>
+<symbol id="i-move-right" viewBox="0 0 24 24"><path d="M18 8L22 12L18 16"/><path d="M2 12H22"/></symbol>
+<symbol id="i-thermometer" viewBox="0 0 24 24"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"/></symbol>
+<symbol id="i-volume-2" viewBox="0 0 24 24"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></symbol>
+<symbol id="i-book-open" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
+<symbol id="i-audio-lines" viewBox="0 0 24 24"><path d="M2 10v3"/><path d="M6 6v11"/><path d="M10 3v18"/><path d="M14 8v7"/><path d="M18 5v13"/><path d="M22 10v3"/></symbol>
+<symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></symbol>
+<symbol id="i-bot" viewBox="0 0 24 24"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></symbol>
+<symbol id="i-graduation-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+<symbol id="i-chart-line" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="m19 9-5 5-4-4-3 3"/></symbol>
+<symbol id="i-clapperboard" viewBox="0 0 24 24"><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z"/><path d="m6.2 5.3 3.1 3.9"/><path d="m12.4 3.4 3.1 4"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></symbol>
+<symbol id="i-stethoscope" viewBox="0 0 24 24"><path d="M11 2v2"/><path d="M5 2v2"/><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/></symbol>
+<symbol id="i-briefcase" viewBox="0 0 24 24"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></symbol>
+<symbol id="i-wallet" viewBox="0 0 24 24"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></symbol>
+<symbol id="i-brain" viewBox="0 0 24 24"><path d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"/><path d="M12 5a3 3 0 1 1 5.997.125 4 4 0 0 1 2.526 5.77 4 4 0 0 1-.556 6.588A4 4 0 1 1 12 18Z"/><path d="M15 13a4.5 4.5 0 0 1-3-4 4.5 4.5 0 0 1-3 4"/><path d="M17.599 6.5a3 3 0 0 0 .399-1.375"/><path d="M6.003 5.125A3 3 0 0 0 6.401 6.5"/><path d="M3.477 10.896a4 4 0 0 1 .585-.396"/><path d="M19.938 10.5a4 4 0 0 1 .585.396"/><path d="M6 18a4 4 0 0 1-1.967-.516"/><path d="M19.967 17.484A4 4 0 0 1 18 18"/></symbol>
+<symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-circle-x" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></symbol>
+<symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></symbol>
+<symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+<symbol id="i-zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol>
+<symbol id="i-laptop" viewBox="0 0 24 24"><path d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9m16 0H4m16 0 1.28 2.55a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45L4 16"/></symbol>
+<symbol id="i-wifi-off" viewBox="0 0 24 24"><path d="M12 20h.01"/><path d="M8.5 16.429a5 5 0 0 1 7 0"/><path d="M5 12.859a10 10 0 0 1 5.17-2.69"/><path d="M19 12.859a10 10 0 0 0-2.007-1.523"/><path d="M2 8.82a15 15 0 0 1 4.177-2.643"/><path d="M22 8.82a15 15 0 0 0-11.288-3.764"/><path d="m2 2 20 20"/></symbol>
+<symbol id="i-train-front" viewBox="0 0 24 24"><path d="M8 3.1V7a4 4 0 0 0 8 0V3.1"/><path d="m9 15-1-1"/><path d="m15 15 1-1"/><path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z"/><path d="m8 19-2 3"/><path d="m16 19 2 3"/></symbol>
+<symbol id="i-calendar-check" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></symbol>
+<symbol id="i-message-circle" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+<symbol id="i-signpost" viewBox="0 0 24 24"><path d="M12 13v8"/><path d="M12 3v3"/><path d="M18 6a2 2 0 0 1 1.387.56l2.307 2.22a1 1 0 0 1 0 1.44l-2.307 2.22A2 2 0 0 1 18 13H6a2 2 0 0 1-1.387-.56l-2.306-2.22a1 1 0 0 1 0-1.44l2.306-2.22A2 2 0 0 1 6 6z"/></symbol>
+<symbol id="i-puzzle" viewBox="0 0 24 24"><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><rect x="14" y="4" width="4" height="16" rx="1"/><rect x="6" y="4" width="4" height="16" rx="1"/></symbol>
+<symbol id="i-user-round" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></symbol>
+<symbol id="i-scale" viewBox="0 0 24 24"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></symbol>
+<symbol id="i-repeat" viewBox="0 0 24 24"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></symbol>
+<symbol id="i-smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" x2="9.01" y1="9" y2="9"/><line x1="15" x2="15.01" y1="9" y2="9"/></symbol>
+<symbol id="i-hand-helping" viewBox="0 0 24 24"><path d="M11 12h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 14"/><path d="m7 18 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"/><path d="m2 13 6 6"/></symbol>
+<symbol id="i-thumbs-up" viewBox="0 0 24 24"><path d="M7 10v12"/><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"/></symbol>
+<symbol id="i-frown" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M16 16s-1.5-2-4-2-4 2-4 2"/><line x1="9" x2="9.01" y1="9" y2="9"/><line x1="15" x2="15.01" y1="9" y2="9"/></symbol>
+<symbol id="i-coffee" viewBox="0 0 24 24"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2v2"/></symbol>
+<symbol id="i-bus" viewBox="0 0 24 24"><path d="M8 6v6"/><path d="M15 6v6"/><path d="M2 12h19.6"/><path d="M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3"/><circle cx="7" cy="18" r="2"/><path d="M9 18h5"/><circle cx="16" cy="18" r="2"/></symbol>
+<symbol id="i-ear" viewBox="0 0 24 24"><path d="M6 8.5a6.5 6.5 0 1 1 13 0c0 6-6 6-6 10a3.5 3.5 0 1 1-7 0"/><path d="M15 8.5a2.5 2.5 0 0 0-5 0v1a2 2 0 1 1 0 4"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></symbol>
+<symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
+<symbol id="i-merge" viewBox="0 0 24 24"><path d="m8 6 4-4 4 4"/><path d="M12 2v10.3a4 4 0 0 1-1.172 2.872L4 22"/><path d="m20 22-5-5"/></symbol>
+<symbol id="i-shuffle" viewBox="0 0 24 24"><path d="m18 14 4 4-4 4"/><path d="m18 2 4 4-4 4"/><path d="M2 18h1.973a4 4 0 0 0 3.3-1.7l5.454-8.6a4 4 0 0 1 3.3-1.7H22"/><path d="M2 6h1.972a4 4 0 0 1 3.6 2.2"/><path d="M22 18h-6.041a4 4 0 0 1-3.3-1.8l-.359-.45"/></symbol>
+<symbol id="i-timer" viewBox="0 0 24 24"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></symbol>
+
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="media/logo.webp" alt="" width="30" height="30"><span>stellas</span></a>
+    <div class="acts">
+      <button class="pill white" type="button" id="menuBtn" aria-haspopup="dialog" aria-controls="menu" aria-label="Разделы"><svg class="ic"><use href="#i-menu"/></svg><span class="lbl">Разделы</span></button>
+      <a class="pill lime" href="#platform">Платформа · 30 €</a>
+      
+    </div>
+  </div>
+  <div class="prog" id="prog"></div>
+</header>
+
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Разделы гайда">
+  <div class="box">
+    <div class="mh"><b>Разделы</b><button class="xbtn" type="button" id="menuClose" aria-label="Закрыть"><svg class="ic"><use href="#i-close"/></svg></button></div>
+    <ol id="menuList">
+      <li><a href="#what"><span>1</span>Что это</a></li>
+      <li><a href="#why"><span>2</span>Зачем он нужен</a></li>
+      <li><a href="#form"><span>3</span>Три формы</a></li>
+      <li><a href="#table"><span>4</span>Вся таблица</a></li>
+      <li><a href="#mines"><span>5</span>Две мины</a></li>
+      <li><a href="#e"><span>6</span>Когда остаётся -e</a></li>
+      <li><a href="#sein"><span>7</span>Sein, haben, werden</a></li>
+      <li><a href="#wir"><span>8</span>Все вместе: wir</a></li>
+      <li><a href="#sep"><span>9</span>Приставка в конец</a></li>
+      <li><a href="#inf"><span>10</span>Приказ без лица</a></li>
+      <li><a href="#polite"><span>11</span>Вежливость</a></li>
+      <li><a href="#errors"><span>12</span>Где ошибаются</a></li>
+      <li><a href="#exc"><span>13</span>Исключения</a></li>
+      <li><a href="#sum"><span>14</span>Итог</a></li>
+      <li><a href="#ex"><span>15</span>10 упражнений</a></li>
+      <li><a href="#platform"><span>16</span>Платформа Stellas</a></li>
+    </ol>
+  </div>
+</div>
+
+<main id="top" lang="ru">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap grid">
+    <div>
+      <h1 class="t1" id="heroT">Imperativ. <em>Как просить</em> по-немецки и не звучать <span class="tlil">как сержант</span></h1>
+      <p class="p">Komm, gib, sei. Три коротких слова, на которых держится половина немецких табличек, инструкций и учебников. Разбираем за <span class="n">15 минут</span>: <b>три формы, две мины и одну вежливую частицу.</b> В конце <span class="n">10</span> упражнений.</p>
+      <div class="stks" aria-hidden="true"><span class="stk pp">du · ihr · Sie</span><span class="stk o">e → i</span><span class="stk l">10 упражнений</span></div>
+      <div class="row cta">
+        <a class="btn" href="#what">Начать разбор <svg class="ic"><use href="#i-arrow-down"/></svg></a>
+        <a class="btn out" href="#platform">340+ таких гайдов</a>
+        
+      </div>
+    </div>
+    <div class="circles" id="circles">
+      <div class="circ c1"><div><b lang="de">Komm!</b><small>приходи</small></div><button class="say" type="button" data-say="Komm!" aria-label="Озвучить Komm"><svg><use href="#spk"/></svg></button></div>
+      <div class="circ c2"><div><b lang="de">Gib!</b><small>дай</small></div><button class="say" type="button" data-say="Gib!" aria-label="Озвучить Gib"><svg><use href="#spk"/></svg></button></div>
+      <div class="circ c3"><div><b lang="de">Sei!</b><small>будь</small></div><button class="say" type="button" data-say="Sei!" aria-label="Озвучить Sei"><svg><use href="#spk"/></svg></button></div>
+    </div>
+  </div>
+</section>
+
+<div class="ribbon" aria-hidden="true">
+  <svg viewBox="0 0 1200 220" preserveAspectRatio="none">
+    <path id="rb1" d="M-40,160 C180,40 380,40 600,120 S960,210 1240,60" fill="none" stroke="#F0FF7C" stroke-width="62" stroke-linecap="round"/>
+    <text dy="10"><textPath href="#rb1" class="rbt" startOffset="0">Komm mal! · Gib her! · Sei leise! · Hör zu! · Nimm Platz! · Komm mal! · Gib her! · Sei leise! · Hör zu! · Nimm Platz! · Komm mal! · Gib her!</textPath></text>
+  </svg>
+</div>
+
+<!-- WHAT -->
+<section id="what">
+  <div class="wrap">
+    <div class="head split">
+      <h2 class="h">Что это <em>вообще такое</em></h2>
+      <p class="p">Imperativ это форма глагола, которой ты <b>просишь, командуешь, запрещаешь или советуешь.</b> По-русски: иди, дай, не трогай, попробуй. Немцы говорят этим тоном каждый день. В магазине, в поезде и на экзамене.</p>
+    </div>
+    <div class="g4">
+      <div class="card ex-card"><span class="num">01</span><div class="kind"><span class="dot" style="background:var(--lil)"><svg class="ic"><use href="#i-hand-helping"/></svg></span>Просьба</div>
+        <div class="ex"><button class="say" type="button" data-say="Gib mir bitte das Salz." aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Gib mir bitte <i class="a" data-c="Akk">das</i> Salz.</p><p class="ru">Дай мне, пожалуйста, соль.</p></div></div></div>
+      <div class="card ex-card"><span class="num">02</span><div class="kind"><span class="dot" style="background:#FDE3DB"><svg class="ic"><use href="#i-zap"/></svg></span>Приказ</div>
+        <div class="ex"><button class="say" type="button" data-say="Komm sofort her!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Komm sofort her!</p><p class="ru">Иди сюда немедленно!<small>(Голос мамы, когда ты уже знаешь, что виноват.)</small></p></div></div></div>
+      <div class="card ex-card"><span class="num">03</span><div class="kind"><span class="dot" style="background:var(--ink);color:#fff"><svg class="ic"><use href="#i-lock"/></svg></span>Запрет</div>
+        <div class="ex"><button class="say" type="button" data-say="Fass das nicht an!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Fass das nicht <i class="pf">an</i>!</p><p class="ru">Не трогай это!</p></div></div></div>
+      <div class="card ex-card"><span class="num">04</span><div class="kind"><span class="dot" style="background:var(--lime)"><svg class="ic"><use href="#i-signpost"/></svg></span>Совет</div>
+        <div class="ex"><button class="say" type="button" data-say="Nimm lieber den Bus." aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Nimm lieber <i class="a" data-c="Akk">den</i> Bus.</p><p class="ru">Лучше езжай на автобусе.<small>(Совет от человека, который уже ехал на такси в час пик.)</small></p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why">
+  <div class="wrap">
+    <div class="head split">
+      <h2 class="h">Зачем он тебе <em>в первый же день</em></h2>
+      <div>
+        <p class="p">Представь первую неделю в Германии. Заходишь в поезд, над дверью табличка. На кофемашине надпись. В учебнике каждое задание начинается одинаково. <b>Hören Sie zu. Lesen Sie. Ergänzen Sie.</b></p>
+        <p class="p">Сначала кажется, что немцы просто любят командовать. Потом доходит: это одна и та же форма. <b>Выучил её один раз, и половина табличек в городе заговорила.</b></p>
+      </div>
+    </div>
+    <p class="small" style="margin:0 0 12px"><svg class="ic"><use href="#i-repeat"/></svg> Нажми на табличку: она перевернётся и озвучит фразу.</p>
+    <div class="signs">
+      <button class="flip sign" type="button" data-say="Einsteigen bitte!"><span class="in"><span class="f1"><span class="tag">Поезд</span><b lang="de">Einsteigen bitte!</b><span class="hint"><svg class="ic"><use href="#i-repeat"/></svg> перевернуть</span></span><span class="f2"><b>Садитесь, пожалуйста.</b><small>Голый инфинитив вместо приказа. Так говорит вокзал.</small></span></span></button>
+      <button class="flip sign" type="button" data-say="Bitte nicht stören"><span class="in"><span class="f1"><span class="tag">Дверь в отеле</span><b lang="de">Bitte nicht stören</b><span class="hint"><svg class="ic"><use href="#i-repeat"/></svg> перевернуть</span></span><span class="f2"><b>Не беспокоить.</b><small>Опять инфинитив. Табличке всё равно, кто ты.</small></span></span></button>
+      <button class="flip" type="button" data-say="Drücken Sie hier."><span class="in"><span class="f1"><span class="tag">Автомат</span><b lang="de">Drücken Sie hier.</b><span class="hint"><svg class="ic"><use href="#i-repeat"/></svg> перевернуть</span></span><span class="f2"><b>Нажмите здесь.</b><small>Sie-форма: сначала глагол, потом Sie.</small></span></span></button>
+      <button class="flip" type="button" data-say="Hören Sie zu."><span class="in"><span class="f1"><span class="tag">Учебник</span><b lang="de">Hören Sie zu.</b><span class="hint"><svg class="ic"><use href="#i-repeat"/></svg> перевернуть</span></span><span class="f2"><b>Слушайте.</b><small>Глагол zuhören. Приставка zu уехала в конец.</small></span></span></button>
+      <button class="flip sign" type="button" data-say="Bitte anschnallen!"><span class="in"><span class="f1"><span class="tag">Самолёт</span><b lang="de">Bitte anschnallen!</b><span class="hint"><svg class="ic"><use href="#i-repeat"/></svg> перевернуть</span></span><span class="f2"><b>Пристегнитесь, пожалуйста.</b><small>Инфинитив плюс bitte. Вежливо и без лица.</small></span></span></button>
+      <button class="flip" type="button" data-say="Komm doch mit!"><span class="in"><span class="f1"><span class="tag">Друг</span><b lang="de">Komm doch mit!</b><span class="hint"><svg class="ic"><use href="#i-repeat"/></svg> перевернуть</span></span><span class="f2"><b>Пошли с нами!</b><small>du-форма плюс doch. Так зовут по-дружески.</small></span></span></button>
+    </div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section id="form">
+  <div class="wrap">
+    <div class="head split">
+      <h2 class="h">Как он собирается. <em>Три формы</em></h2>
+      <p class="p">Imperativ бывает для трёх адресатов: <b>ты (du), вы-компания (ihr) и вы-вежливо (Sie).</b> Берёшь обычный глагол в настоящем времени и чуть-чуть его ломаешь. Смотри, как.</p>
+    </div>
+    <div class="legend" aria-label="Цвета на сайте">
+      <span><i class="e">-st</i> окончание</span>
+      <span><i class="v">i</i> гласная поменялась</span>
+      <span><i class="pr">Sie</i> местоимение</span>
+      <span><i class="a" data-c="Akk">den</i> артикль и падеж</span>
+      <span><i class="pf">auf</i> приставка</span>
+    </div>
+    <div class="mach" id="mach" style="margin-top:18px">
+      <div class="row" style="justify-content:space-between">
+        <div class="tabs" role="group" aria-label="Кому">
+          <button class="tab" type="button" data-f="du" aria-pressed="true">du · ты</button>
+          <button class="tab" type="button" data-f="ihr" aria-pressed="false">ihr · вы, ребята</button>
+          <button class="tab" type="button" data-f="Sie" aria-pressed="false">Sie · вы, вежливо</button>
+        </div>
+      </div>
+      <div class="tabs" role="group" aria-label="Глагол">
+        <button class="tab v2" type="button" data-vb="kommen" aria-pressed="true">kommen</button>
+        <button class="tab v2" type="button" data-vb="nehmen" aria-pressed="false">nehmen</button>
+        <button class="tab v2" type="button" data-vb="fahren" aria-pressed="false">fahren</button>
+        <button class="tab v2" type="button" data-vb="arbeiten" aria-pressed="false">arbeiten</button>
+        <button class="tab v2" type="button" data-vb="sein" aria-pressed="false">sein</button>
+      </div>
+      <div class="stage">
+        <div class="blocks" id="mBlocks" lang="de" aria-live="polite"><span class="blk">Komm</span><span class="blk bang">!</span></div>
+        <div class="cap"><p id="mCap">Готово: <b lang="de">Komm!</b> (приходи)</p><button class="say" type="button" id="mSay" data-say="Komm!" aria-label="Озвучить результат"><svg><use href="#spk"/></svg></button></div>
+      </div>
+      <ol class="steps" id="mSteps">
+        <li><span>1</span><div id="st1">Берёшь du-форму: <b lang="de">du kommst</b></div></li>
+        <li><span>2</span><div id="st2">Убираешь <b>du</b> и окончание <b class="e">-st</b></div></li>
+        <li><span>3</span><div id="st3">Готово: <b lang="de">Komm!</b></div></li>
+      </ol>
+      <div class="mine" id="mMine" hidden><svg class="ic"><use href="#i-mine"/></svg><span id="mMineT"></span></div>
+    </div>
+
+    <div class="card" style="margin-top:14px">
+      <div class="qc" data-qc>
+        <p class="small" style="margin:0">Проверь себя за 5 секунд</p>
+        <p class="q"><span lang="de">du gibst</span> → ?</p>
+        <div class="opts" lang="de">
+          <button class="opt" type="button" data-ok="0">Gibst!</button>
+          <button class="opt" type="button" data-ok="1">Gib!</button>
+          <button class="opt" type="button" data-ok="0">Geb!</button>
+        </div>
+        <p class="fb" hidden data-yes="Да. Убрали du и -st, гласная i осталась: &lt;b lang=&quot;de&quot;&gt;Gib!&lt;/b&gt; Дай!" data-no="Почти. От du gibst убираем du и окончание -st. Гласная i остаётся: &lt;b lang=&quot;de&quot;&gt;Gib!&lt;/b&gt;"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TABLE -->
+<section id="table">
+  <div class="wrap">
+    <div class="head split">
+      <h2 class="h">Вся таблица <em>на одном экране</em></h2>
+      <p class="p">20 глаголов, которые встречаются чаще всего. Строки появляются по одной. <b>Нажми на динамик, услышишь все три формы подряд.</b></p>
+    </div>
+    <table class="tbl" id="tbl">
+      <thead><tr><th>Глагол</th><th>du</th><th>ihr</th><th>Sie</th><th>Перевод</th><th><span class="sr" style="position:absolute;left:-9999px">Озвучка</span></th></tr></thead>
+      <tbody lang="de">
+        <tr class="grp"><td colspan="6" lang="ru">Обычные</td></tr>
+        <tr><td>kommen</td><td data-l="du">Komm!</td><td data-l="ihr">Komm<i class="e">t</i>!</td><td data-l="Sie">Komm<i class="e">en</i> <i class="pr">Sie</i>!</td><td class="ru" lang="ru" data-l="Перевод">приходи</td><td><button class="say" type="button" data-say="Komm! Kommt! Kommen Sie!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button></td></tr>
+        <tr><td>machen</td><td data-l="du">Mach!</td><td data-l="ihr">Mach<i class="e">t</i>!</td><td data-l="Sie">Mach<i class="e">en</i> <i class="pr">Sie</i>!</td><td class="ru" lang="ru" data-l="Перевод">делай</td><td><button class="say" type="button" data-say="Mach! Macht! Machen Sie!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button></td></tr>
+        <tr><td>gehen</td><td data-l="du">Geh!</td><td data-l="ihr">Geh<i class="e">t</i>!</td><td data-l="Sie">Geh<i class="e">en</i> <i class="pr">Sie</i>!</td><td class="ru" lang="ru" data-l="Перевод">иди</td><td><button class="say" type="button" data-say="Geh! Geht! Gehen Sie!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button></td></tr>
+        <tr class="grp"><td colspan="6" lang="ru">e меняется на i или ie</td></tr>
+        <tr><td>geben</td><td data-l="du">G<i class="v">i</i>b!</td><td data-l="ihr">Geb<i class="e">t</i>!</td><td data-l="Sie">Geb<i class="e">en</i> <i class="pr">Sie</i>!</td><td class="ru" lang="ru" data-l="Перевод">дай</td><td><button class="say" type="button" data-say="Gib! Gebt! Geben Sie!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button></td></tr>
+        <tr><td>nehmen</td><td data-l="du">N<i class="v">i</i>mm!</td><td data-l="ihr">Nehm<i class="e">t</i>!</td><td data-l="Sie">Nehm<i class="e">en</i> <i class="pr">Sie</i>!</td><td class="ru" lang="ru" data-l="Перевод">возьми</td><td><button class="say" type="button" data-say="Nimm! Nehmt! Nehmen Sie!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button></td></tr>
+        <tr><td>sehen</td><td data-l="du">S<i class="v">ie</i>h!</td><td data-l="ihr">Seh<i class="e">t</i>!</td><td data-l="Sie">Seh<i class="e">en</i> <i class="pr">Sie</i>!</td><td class="ru" lang="ru" data-l="Перевод">смотри</td><td><button class="say" type="button" data-say="Sieh! Seht! Sehen Sie!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button></td></tr>
+        <tr><td>lesen</td><td data-l="du">L<i class="v">ie</i>s!</td><td data-l="ihr">Les<i class="e">t</i>!</td><td data-l="Sie">Les<i class="e">en</i> <i class="pr">Sie</i>!</td><td class="ru" lang="ru" data-l="Перевод">читай</td><td><button class="say" type="button" data-say="Lies! Lest! Lesen Sie!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button></td></tr>
+        <tr><td>essen</td><td data-l="du"><i class="v">I</i>ss!</td><td data-l="ihr">Ess<i class="e">t</i>!</td><td data-l="Sie">Ess<i class="e">en</i> <i class="pr">Sie</i>!</td><td class="ru" lang="ru" data-l="Перевод">ешь</td><td><button class="say" type="button" data-say="Iss! Esst! Essen Sie!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button></td></tr>
+        <tr><td>sprechen</td><td data-l="du">Spr<i class="v">i</i>ch!</td><td data-l="ihr">Sprech<i class="e">t</i>!</td><td data-l="Sie">Sprech<i class="e">en</i> <i class="pr">Sie</i>!</td><td class="ru" lang="ru" data-l="Перевод">говори</td><td><button class="say" type="button" data-say="Sprich! Sprecht! Sprechen Sie!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button></td></tr>
+        <tr><td>helfen</td><td data-l="du">H<i class="v">i</i>lf!</td><td data-l="ihr">Helf<i class="e">t</i>!</td><td data-l="Sie">Helf<i class="e">en</i> <i class="pr">Sie</i>!</td><td class="ru" lang="ru" data-l="Перевод">помоги</td><td><button class="say" type="button" data-say="Hilf! Helft! Helfen Sie!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button></td></tr>
+        <tr class="grp"><td colspan="6" lang="ru">Умлаут из du-формы уходит</td></tr>
+        <tr><td>fahren</td><td data-l="du">Fahr!</td><td data-l="ihr">Fahr<i class="e">t</i>!</td><td data-l="Sie">Fahr<i class="e">en</i> <i class="pr">Sie</i>!</td><td class="ru" lang="ru" data-l="Перевод">езжай</td><td><button class="say" type="button" data-say="Fahr! Fahrt! Fahren Sie!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button></td></tr>
+        <tr><td>laufen</td><td data-l="du">Lauf!</td><td data-l="ihr">Lauf<i class="e">t</i>!</td><td data-l="Sie">Lauf<i class="e">en</i> <i class="pr">Sie</i>!</td><td class="ru" lang="ru" data-l="Перевод">беги</td><td><button class="say" type="button" data-say="Lauf! Lauft! Laufen Sie!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button></td></tr>
+        <tr><td>schlafen</td><td data-l="du">Schlaf!</td><td data-l="ihr">Schlaf<i class="e">t</i>!</td><td data-l="Sie">Schlaf<i class="e">en</i> <i class="pr">Sie</i>!</td><td class="ru" lang="ru" data-l="Перевод">спи</td><td><button class="say" type="button" data-say="Schlaf! Schlaft! Schlafen Sie!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button></td></tr>
+        <tr class="grp"><td colspan="6" lang="ru">На конце остаётся -e</td></tr>
+        <tr><td>arbeiten</td><td data-l="du">Arbeit<i class="e">e</i>!</td><td data-l="ihr">Arbeit<i class="e">et</i>!</td><td data-l="Sie">Arbeit<i class="e">en</i> <i class="pr">Sie</i>!</td><td class="ru" lang="ru" data-l="Перевод">работай</td><td><button class="say" type="button" data-say="Arbeite! Arbeitet! Arbeiten Sie!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button></td></tr>
+        <tr><td>warten</td><td data-l="du">Wart<i class="e">e</i>!</td><td data-l="ihr">Wart<i class="e">et</i>!</td><td data-l="Sie">Wart<i class="e">en</i> <i class="pr">Sie</i>!</td><td class="ru" lang="ru" data-l="Перевод">жди</td><td><button class="say" type="button" data-say="Warte! Wartet! Warten Sie!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button></td></tr>
+        <tr><td>öffnen</td><td data-l="du">Öffn<i class="e">e</i>!</td><td data-l="ihr">Öffn<i class="e">et</i>!</td><td data-l="Sie">Öffn<i class="e">en</i> <i class="pr">Sie</i>!</td><td class="ru" lang="ru" data-l="Перевод">открой</td><td><button class="say" type="button" data-say="Öffne! Öffnet! Öffnen Sie!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button></td></tr>
+        <tr><td>lächeln</td><td data-l="du">Lächl<i class="e">e</i>!</td><td data-l="ihr">Lächel<i class="e">t</i>!</td><td data-l="Sie">Lächel<i class="e">n</i> <i class="pr">Sie</i>!</td><td class="ru" lang="ru" data-l="Перевод">улыбнись</td><td><button class="say" type="button" data-say="Lächle! Lächelt! Lächeln Sie!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button></td></tr>
+        <tr class="grp"><td colspan="6" lang="ru">Три упрямца</td></tr>
+        <tr><td>sein</td><td data-l="du">Sei!</td><td data-l="ihr">Seid!</td><td data-l="Sie">Seien <i class="pr">Sie</i>!</td><td class="ru" lang="ru" data-l="Перевод">будь</td><td><button class="say" type="button" data-say="Sei! Seid! Seien Sie!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button></td></tr>
+        <tr><td>haben</td><td data-l="du">Hab!</td><td data-l="ihr">Hab<i class="e">t</i>!</td><td data-l="Sie">Hab<i class="e">en</i> <i class="pr">Sie</i>!</td><td class="ru" lang="ru" data-l="Перевод">имей</td><td><button class="say" type="button" data-say="Hab! Habt! Haben Sie!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button></td></tr>
+        <tr><td>werden</td><td data-l="du">Werd!</td><td data-l="ihr">Werd<i class="e">et</i>!</td><td data-l="Sie">Werd<i class="e">en</i> <i class="pr">Sie</i>!</td><td class="ru" lang="ru" data-l="Перевод">стань</td><td><button class="say" type="button" data-say="Werd! Werdet! Werden Sie!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button></td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<div class="ribbon" aria-hidden="true">
+  <svg viewBox="0 0 1200 220" preserveAspectRatio="none">
+    <path id="rb2" d="M-40,70 C220,200 420,200 640,110 S980,20 1240,150" fill="none" stroke="#E6BBF2" stroke-width="62" stroke-linecap="round"/>
+    <text dy="10"><textPath href="#rb2" class="rbt" startOffset="0">du gibst → Gib! · du liest → Lies! · du fährst → Fahr! · du nimmst → Nimm! · du gibst → Gib! · du liest → Lies! · du fährst → Fahr!</textPath></text>
+  </svg>
+</div>
+
+<!-- MINES -->
+<section id="mines">
+  <div class="wrap">
+    <div class="head"><h2 class="h">Две мины <em>в du-форме</em></h2></div>
+    <div class="g2">
+      <div class="card lime hov">
+        <h3 class="h3">Первая мина. <em>e меняется на i</em></h3>
+        <p class="p sm" style="color:var(--ink2)">Если в du-форме гласная поменялась с e на i или ie, в Imperativ она так и остаётся. Глагол уже один раз мутировал. Обратно он не хочет.</p>
+        <div class="ex"><button class="say" type="button" data-say="Lies den Text!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">du l<i class="v">ie</i>st → L<i class="v">ie</i>s <i class="a" data-c="Akk">den</i> Text!</p><p class="ru">Прочитай текст!</p></div></div>
+        <div class="ex"><button class="say" type="button" data-say="Hilf mir!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">du h<i class="v">i</i>lfst → H<i class="v">i</i>lf mir!</p><p class="ru">Помоги мне!</p></div></div>
+      </div>
+      <div class="card org hov">
+        <h3 class="h3">Вторая мина. <em>Умлаут уходит</em></h3>
+        <p class="p sm" style="color:#ffe3da">du fährst, du läufst, du schläfst. Умлаут тут появился только ради du. В Imperativ его нет. <b style="color:#fff">Немецкий как бывший: в одной форме с тобой, в другой делает вид, что вы не знакомы.</b></p>
+        <div class="ex"><button class="say" type="button" data-say="Fahr langsamer!" aria-label="Озвучить" style="background:#fff"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de" style="color:#fff">du fährst → Fahr langsamer!</p><p class="ru" style="color:#ffe3da">Езжай медленнее!</p></div></div>
+        <div class="ex"><button class="say" type="button" data-say="Lauf schneller!" aria-label="Озвучить" style="background:#fff"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de" style="color:#fff">du läufst → Lauf schneller!</p><p class="ru" style="color:#ffe3da">Беги быстрее!</p></div></div>
+      </div>
+    </div>
+    <p class="small" style="margin:24px 0 12px"><svg class="ic"><use href="#i-repeat"/></svg> Переверни и проверь. Сначала скажи вслух сам, потом нажми.</p>
+    <div class="deck">
+      <button class="flip" type="button" data-say="Sieh mal!"><span class="in"><span class="f1"><b lang="de">du siehst →</b><span class="hint">какой Imperativ?</span></span><span class="f2"><b lang="de">Sieh!</b><small>e → ie осталась</small></span></span></button>
+      <button class="flip" type="button" data-say="Schlaf gut!"><span class="in"><span class="f1"><b lang="de">du schläfst →</b><span class="hint">какой Imperativ?</span></span><span class="f2"><b lang="de">Schlaf!</b><small>умлаут ушёл</small></span></span></button>
+      <button class="flip" type="button" data-say="Iss langsam!"><span class="in"><span class="f1"><b lang="de">du isst →</b><span class="hint">какой Imperativ?</span></span><span class="f2"><b lang="de">Iss!</b><small>e → i осталась</small></span></span></button>
+      <button class="flip" type="button" data-say="Wasch dir die Hände!"><span class="in"><span class="f1"><b lang="de">du wäschst →</b><span class="hint">какой Imperativ?</span></span><span class="f2"><b lang="de">Wasch!</b><small>умлаут ушёл</small></span></span></button>
+      <button class="flip" type="button" data-say="Sprich lauter!"><span class="in"><span class="f1"><b lang="de">du sprichst →</b><span class="hint">какой Imperativ?</span></span><span class="f2"><b lang="de">Sprich!</b><small>e → i осталась</small></span></span></button>
+      <button class="flip" type="button" data-say="Lass das!"><span class="in"><span class="f1"><b lang="de">du lässt →</b><span class="hint">какой Imperativ?</span></span><span class="f2"><b lang="de">Lass!</b><small>умлаут ушёл</small></span></span></button>
+      <button class="flip" type="button" data-say="Vergiss das nicht!"><span class="in"><span class="f1"><b lang="de">du vergisst →</b><span class="hint">какой Imperativ?</span></span><span class="f2"><b lang="de">Vergiss!</b><small>e → i осталась</small></span></span></button>
+      <button class="flip" type="button" data-say="Trag die Tasche!"><span class="in"><span class="f1"><b lang="de">du trägst →</b><span class="hint">какой Imperativ?</span></span><span class="f2"><b lang="de">Trag!</b><small>умлаут ушёл</small></span></span></button>
+    </div>
+  </div>
+</section>
+
+<!-- -E -->
+<section id="e">
+  <div class="wrap">
+    <div class="head split">
+      <h2 class="h">Когда на конце <em>остаётся -e</em></h2>
+      <p class="p">Попробуй сказать <b lang="de">Arbeit!</b> без e. Получилось существительное, работа. Немцы тоже так подумали. Поэтому в трёх случаях <b>-e на конце остаётся.</b></p>
+    </div>
+    <div class="g3">
+      <div class="card"><span class="num">01</span><h3 class="h3" style="padding-right:56px">Основа на <em>-t</em> или <em>-d</em></h3>
+        <div class="ex"><button class="say" type="button" data-say="Warte kurz!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Wart<i class="e">e</i> kurz!</p><p class="ru">Подожди секунду!</p></div></div>
+        <div class="ex"><button class="say" type="button" data-say="Finde den Fehler!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Find<i class="e">e</i> <i class="a" data-c="Akk">den</i> Fehler!</p><p class="ru">Найди ошибку!</p></div></div></div>
+      <div class="card"><span class="num">02</span><h3 class="h3" style="padding-right:56px">Основа на <em>-m</em> или <em>-n</em> после согласной</h3>
+        <div class="ex"><button class="say" type="button" data-say="Öffne das Fenster!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Öffn<i class="e">e</i> <i class="a" data-c="Akk">das</i> Fenster!</p><p class="ru">Открой окно!</p></div></div>
+        <div class="ex"><button class="say" type="button" data-say="Atme tief!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Atm<i class="e">e</i> tief!</p><p class="ru">Дыши глубже! (Полезно перед экзаменом.)</p></div></div></div>
+      <div class="card"><span class="num">03</span><h3 class="h3" style="padding-right:56px">Глаголы на <em>-eln</em> и <em>-ern</em></h3>
+        <div class="ex"><button class="say" type="button" data-say="Lächle mal!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Lächl<i class="e">e</i> mal!</p><p class="ru">Улыбнись! (Фотограф, который тебя не знает.)</p></div></div>
+        <div class="ex"><button class="say" type="button" data-say="Ändere das Passwort!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Änder<i class="e">e</i> <i class="a" data-c="Akk">das</i> Passwort!</p><p class="ru">Поменяй пароль!</p></div></div></div>
+    </div>
+    <p class="p sm">И ещё одно. <b lang="de">Komme! Gehe! Bleibe!</b> с буквой e тоже правильно. Так пишут в книгах и говорят очень торжественные люди. В жизни <b lang="de">Komm! Geh! Bleib!</b></p>
+  </div>
+</section>
+
+<!-- SEIN -->
+<section id="sein">
+  <div class="wrap">
+    <div class="head split">
+      <h2 class="h">Sein, haben, werden. <em>Три упрямца</em></h2>
+      <p class="p">У <b lang="de">sein</b> свои формы целиком, их просто запоминаешь. <b lang="de">haben</b> и <b lang="de">werden</b> почти послушные. Переключай, кому говоришь.</p>
+    </div>
+    <div class="seg" role="group" aria-label="Кому" id="seinSeg">
+      <button type="button" data-p="0" aria-pressed="true">du</button>
+      <button type="button" data-p="1" aria-pressed="false">ihr</button>
+      <button type="button" data-p="2" aria-pressed="false">Sie</button>
+    </div>
+    <div class="g3" style="margin-top:14px" id="seinCards">
+      <div class="card lil"><h3 class="h3">sein</h3><div class="ex"><button class="say" type="button" data-say="Sei leise!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de" data-v="Sei leise!|Seid leise!|Seien Sie leise!">Sei leise!</p><p class="ru" data-v="Тише! (тебе)|Тише! (вам, ребята)|Тише, пожалуйста! (вежливо)">Тише! (тебе)</p></div></div></div>
+      <div class="card lime"><h3 class="h3">haben</h3><div class="ex"><button class="say" type="button" data-say="Hab keine Angst!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de" data-v="Hab keine Angst!|Habt keine Angst!|Haben Sie keine Angst!">Hab keine Angst!</p><p class="ru" data-v="Не бойся!|Не бойтесь!|Не бойтесь! (вежливо)">Не бойся!</p></div></div></div>
+      <div class="card"><h3 class="h3">werden</h3><div class="ex"><button class="say" type="button" data-say="Werd nicht nervös!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de" data-v="Werd nicht nervös!|Werdet nicht nervös!|Werden Sie nicht nervös!">Werd nicht nervös!</p><p class="ru" data-v="Не нервничай!|Не нервничайте!|Не нервничайте! (вежливо)">Не нервничай!</p></div></div></div>
+    </div>
+    <p class="p sm"><b lang="de">Seien Sie</b> единственная Sie-форма, которая не совпадает с обычным <span lang="de">Sie sind</span>. Запомни её как имя человека.</p>
+  </div>
+</section>
+
+<!-- WIR -->
+<section id="wir">
+  <div class="wrap">
+    <div class="head split">
+      <h2 class="h">А если <em>все вместе?</em></h2>
+      <p class="p">По-русски: давай пойдём, давайте поедим. В немецком для этого <b>три способа</b>, и все нормальные.</p>
+    </div>
+    <div class="g3">
+      <div class="card"><span class="num">01</span><div class="kind">Глагол + wir</div><div class="ex"><button class="say" type="button" data-say="Gehen wir essen!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Gehen <i class="pr">wir</i> essen!</p><p class="ru">Пойдём поедим! Самая полезная фраза в Германии после Entschuldigung.</p></div></div></div>
+      <div class="card"><span class="num">02</span><div class="kind">Lass uns / Lasst uns</div><div class="ex"><button class="say" type="button" data-say="Lass uns anfangen!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Lass uns <i class="pf">an</i>fangen!</p><p class="ru">Давай начнём! Lass, если говоришь одному. Lasst, если нескольким.</p></div></div></div>
+      <div class="card"><span class="num">03</span><div class="kind">Wollen wir...?</div><div class="ex"><button class="say" type="button" data-say="Wollen wir tanzen?" aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Wollen <i class="pr">wir</i> tanzen?</p><p class="ru">Потанцуем? Вопрос, а по сути приглашение.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SEP -->
+<section id="sep">
+  <div class="wrap">
+    <div class="head split">
+      <h2 class="h">Приставка <em>уезжает в конец</em></h2>
+      <p class="p">У глаголов с отделяемой приставкой (<span lang="de">aufmachen, anrufen, zuhören</span>) в Imperativ <b>глагол идёт первым, а приставка в самый конец.</b> Как чемодан, который всегда последним выезжает на ленту.</p>
+    </div>
+    <div class="mach">
+      <div class="tabs" role="group" aria-label="Глагол" id="sepTabs">
+        <button class="tab v2" type="button" data-i="0" aria-pressed="true">aufmachen</button>
+        <button class="tab v2" type="button" data-i="1" aria-pressed="false">anrufen</button>
+        <button class="tab v2" type="button" data-i="2" aria-pressed="false">zuhören</button>
+        <button class="tab v2" type="button" data-i="3" aria-pressed="false">aufstehen</button>
+      </div>
+      <div class="stage">
+        <div class="blocks" id="sBlocks" lang="de"><span class="blk">Mach</span><span class="blk">das Fenster</span><span class="blk pf">auf</span><span class="blk bang">!</span></div>
+        <div class="cap"><p id="sCap">Открой окно!</p><button class="say" type="button" id="sSay" data-say="Mach das Fenster auf!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INF -->
+<section id="inf">
+  <div class="wrap">
+    <div class="head split">
+      <h2 class="h">Приказ <em>без лица</em></h2>
+      <p class="p">Таблички, инструкции, объявления в поезде. Немцу некогда выбирать между du и Sie, поэтому он ставит <b>голый инфинитив.</b> Чаще всего с nicht или bitte.</p>
+    </div>
+    <div class="board">
+      <div class="plate b1"><span class="ico"><svg class="ic"><use href="#i-train-front"/></svg></span><div class="ex"><button class="say" type="button" data-say="Einsteigen bitte!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Einsteigen bitte!</p><p class="ru">Посадка! Заходите.</p></div></div></div>
+      <div class="plate b2"><span class="ico"><svg class="ic"><use href="#i-lock"/></svg></span><div class="ex"><button class="say" type="button" data-say="Nicht öffnen, bevor der Zug hält!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Nicht öffnen, bevor <i class="a" data-c="Nom">der</i> Zug hält!</p><p class="ru">Не открывать до остановки поезда!</p></div></div></div>
+      <div class="plate b3"><span class="ico"><svg class="ic"><use href="#i-house"/></svg></span><div class="ex"><button class="say" type="button" data-say="Bitte nicht stören!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Bitte nicht stören!</p><p class="ru">Не беспокоить!</p></div></div></div>
+      <div class="plate b2"><span class="ico"><svg class="ic"><use href="#i-circle-x"/></svg></span><div class="ex"><button class="say" type="button" data-say="Nicht rauchen!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Nicht rauchen!</p><p class="ru">Не курить!</p></div></div></div>
+      <div class="plate b1"><span class="ico"><svg class="ic"><use href="#i-anchor"/></svg></span><div class="ex"><button class="say" type="button" data-say="Bitte anschnallen!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Bitte <i class="pf">an</i>schnallen!</p><p class="ru">Пристегнитесь, пожалуйста!</p></div></div></div>
+      <div class="plate b3"><span class="ico"><svg class="ic"><use href="#i-sun"/></svg></span><div class="ex"><button class="say" type="button" data-say="Rasen nicht betreten!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Rasen nicht betreten!</p><p class="ru">По газону не ходить! Газон тут важнее тебя.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- POLITE -->
+<section id="polite">
+  <div class="wrap">
+    <div class="head split">
+      <h2 class="h">Как смягчить <em>и не звучать как сержант</em></h2>
+      <p class="p">Голый Imperativ звучит резко. Немцы его смягчают маленькими словами. <b>Двигай ползунок</b> и смотри, как одна и та же просьба становится вежливее.</p>
+    </div>
+    <div class="pol">
+      <div class="out">
+        <div>
+          <p class="lvl" id="polL">Уровень 1 из 8</p>
+          <div class="ex" style="margin-top:10px"><button class="say" type="button" id="polSay" data-say="Fenster auf!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de" id="polD">Fenster <i class="pf">auf</i>!</p><p class="ru" id="polR">Окно открыть! Так кричит тренер в раздевалке.</p></div></div>
+        </div>
+        <div>
+          <div class="meter" aria-hidden="true"><i id="polM" style="transform:scaleX(.125)"></i></div>
+          <input class="range" id="polIn" type="range" min="1" max="8" value="1" step="1" aria-label="Уровень вежливости">
+          <div class="rl"><span>резко</span><span>очень вежливо</span></div>
+        </div>
+      </div>
+      <div class="parts">
+        <div class="card hov"><b lang="de">bitte</b><p>пожалуйста. Ставится после глагола или в конце: <span lang="de">Komm bitte!</span></p></div>
+        <div class="card hov"><b lang="de">mal</b><p>смягчает до "-ка": <span lang="de">Komm mal her!</span> Иди-ка сюда.</p></div>
+        <div class="card hov"><b lang="de">doch</b><p>"ну давай": <span lang="de">Setz dich doch!</span> Да садись ты.</p></div>
+        <div class="card hov"><b lang="de">einfach</b><p>"просто": <span lang="de">Ruf einfach an!</span> Просто позвони.</p></div>
+      </div>
+    </div>
+    <div class="card lime hov" style="margin-top:14px">
+      <div class="kind"><span class="dot" style="background:#fff"><svg class="ic"><use href="#i-graduation-cap"/></svg></span>Где это на экзамене</div>
+      <p class="p sm" style="margin:0;color:var(--ink2)">На <b>Goethe A1</b> (Start Deutsch 1) и <b>telc Deutsch A1</b> в устной части есть <b lang="de">Teil 3: Bitten formulieren und darauf reagieren.</b> Тебе дают карточку с картинкой, ты просишь, партнёр отвечает. Ровно вот этими формами: <span lang="de">Gib mir bitte...</span>, <span lang="de">Können Sie bitte...?</span> А сами задания на экзамене тоже написаны Imperativ: <span lang="de">Lesen Sie. Kreuzen Sie an.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ERRORS -->
+<section id="errors">
+  <div class="wrap">
+    <div class="head split">
+      <h2 class="h">Где ошибаются <em>русскоязычные</em></h2>
+      <p class="p">Мы думаем по-русски и переводим слово в слово. Сверху как сказал бы русский, ниже как построил бы немец. <b>Красное лишнее, зелёное правильно.</b></p>
+    </div>
+    <div class="cmp" id="cmp">
+      <div class="nav" role="group" aria-label="Ошибки" id="cmpNav"></div>
+      <div class="lane"><div class="lb"><i style="background:var(--lil3)">ру</i>По-русски</div><div class="bl ruL" id="cRu"></div></div>
+      <div class="lane"><div class="lb"><i style="background:#FDE3DB">✗</i>Перевёл в лоб</div><div class="bl bad" id="cBad" lang="de"></div></div>
+      <div class="lane"><div class="lb"><i style="background:var(--lime)">✓</i>Как строит немец</div><div class="bl good" id="cGood" lang="de"></div></div>
+      <div class="row" style="justify-content:space-between;align-items:flex-start;flex-wrap:nowrap;gap:12px"><p class="why" id="cWhy" style="flex:1"></p><button class="say" type="button" id="cSay" data-say="" aria-label="Озвучить правильный вариант"><svg><use href="#spk"/></svg></button></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXC -->
+<section id="exc">
+  <div class="wrap">
+    <div class="head split">
+      <h2 class="h">Исключения. <em>Их мало, честно</em></h2>
+      <p class="p">Немецкий любит правила. Даже исключения у него <b>по списку.</b></p>
+    </div>
+    <div class="g2">
+      <div class="card"><span class="num">01</span><h3 class="h3" style="padding-right:56px"><span lang="de">werden</span> без i</h3><p class="p sm">В du-форме <span lang="de">du wirst</span>, но Imperativ без i: <b lang="de">Werd!</b> или <b lang="de">Werde!</b> Главный отказник от первой мины.</p>
+        <div class="ex"><button class="say" type="button" data-say="Werde endlich erwachsen!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Werde endlich erwachsen!</p><p class="ru">Повзрослей уже! (Тётя на семейном празднике.)</p></div></div></div>
+      <div class="card"><span class="num">02</span><h3 class="h3" style="padding-right:56px"><span lang="de">sein</span> живёт отдельно</h3><p class="p sm"><b lang="de">Sei! Seid! Seien Sie!</b> Ничего не берётся из <span lang="de">du bist, ihr seid, Sie sind</span> по правилу. Просто выучи три слова.</p>
+        <div class="ex"><button class="say" type="button" data-say="Seien Sie vorsichtig!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Seien <i class="pr">Sie</i> vorsichtig!</p><p class="ru">Будьте осторожны!</p></div></div></div>
+      <div class="card"><span class="num">03</span><h3 class="h3" style="padding-right:56px"><span lang="de">siehe</span> в текстах</h3><p class="p sm">В книгах и документах пишут старую форму с e: <b lang="de">siehe Seite 5</b>, смотри страницу 5. В речи так не говорят.</p></div>
+      <div class="card"><span class="num">04</span><h3 class="h3" style="padding-right:56px">Точка вместо <em>!</em></h3><p class="p sm">Восклицательный знак ставят, когда реально командуют. Спокойную просьбу пишут с точкой: <b lang="de">Gib mir bitte das Salz.</b> Если в письме преподавателю поставишь "!", прозвучит как крик.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SUM -->
+<section id="sum">
+  <div class="wrap">
+    <div class="head"><h2 class="h">Итог. <em>Три формы и две мины</em></h2></div>
+    <div class="cheat">
+      <div class="card lil hov"><div class="kind">du</div><p class="big" lang="de">Komm!</p><p>du-форма без <b>du</b> и без <b class="e">-st</b>. Гласная <i class="v">i</i> остаётся, умлаут уходит, после -t и -d добавь -e.</p></div>
+      <div class="card lime hov"><div class="kind">ihr</div><p class="big" lang="de">Komm<i class="e">t</i>!</p><p>ihr-форма, только без <b>ihr</b>. Больше ничего не трогаешь.</p></div>
+      <div class="card ink hov"><div class="kind">Sie</div><p class="big" lang="de">Kommen <i class="pr">Sie</i>!</p><p>Глагол первым, <b style="color:#fff">Sie</b> вторым. Sie не выкидываем никогда.</p></div>
+    </div>
+    <div class="g3" style="margin-top:12px">
+      <div class="card hov"><div class="kind"><svg class="ic"><use href="#i-crown"/></svg> Упрямцы</div><p class="p sm" style="margin:0"><b lang="de">Sei! Seid! Seien Sie!</b> Hab! Werd!</p></div>
+      <div class="card hov"><div class="kind"><svg class="ic"><use href="#i-heart"/></svg> Смягчить</div><p class="p sm" style="margin:0"><b lang="de">bitte, mal, doch.</b> Ещё вежливее: <span lang="de">Könnten Sie bitte...?</span></p></div>
+      <div class="card hov"><div class="kind"><svg class="ic"><use href="#i-move-right"/></svg> Приставка</div><p class="p sm" style="margin:0">В самый конец: <b lang="de">Ruf mich <i class="pf">an</i>!</b></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXERCISES -->
+<section id="ex">
+  <div class="wrap">
+    <div class="head split">
+      <h2 class="h">10 упражнений. <em>Проверка сразу</em></h2>
+      <p class="p">Пять типов: выбери, впиши, собери, найди ошибку, выбери вежливый. <b>После ответа сразу разбор.</b></p>
+    </div>
+    <div class="score" id="score"><span>Решено <b id="scDone">0</b> из 10</span><span class="n" id="scOk">0 верно</span></div>
+    <div class="xlist" id="xlist"></div>
+    <div class="finish" id="finish" hidden>
+      <div class="big" id="fnBig">0/10</div>
+      <p id="fnMsg"></p>
+      <div class="row">
+        <button class="btn lime" type="button" id="again"><svg class="ic"><use href="#i-repeat"/></svg> Пройти ещё раз</button>
+        <a class="btn out" style="color:#fff;box-shadow:inset 0 0 0 1.5px #fff" href="#platform">Ещё 339 тем</a>
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<section id="platform">
+  <div class="wrap">
+    <div class="bridge">
+      <h2 class="h">Эту тему ты прошёл за <span class="tm" id="mins">15 минут</span>. А на платформе так разобраны <em>все 340+</em></h2>
+      <p class="p sm" style="color:var(--ink2);margin-top:6px">Ниже два блока: сама платформа и подготовка к экзаменам внутри неё. Обе кнопки ведут на одну страницу покупки.</p>
+    </div>
+  </div>
+</section>
+
+<section id="pl1" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head"><h2 class="h">Урок идёт по-немецки. <em>А ты пока нет</em></h2></div>
+    <div class="story">
+      <div class="txt">
+        <p class="p">Integrationskurs, третья неделя. Преподаватель говорит только по-немецки, так положено. Говорит: <b lang="de">Schlagen Sie das Buch auf Seite 42 auf.</b></p>
+        <p class="p">Ты застрял на schlagen. Schlagen это бить. Кого бить? Книгу? Пока думаешь, все уже на сорок второй странице и что-то подчёркивают.</p>
+        <p class="p">Спрашиваешь соседа. Сосед говорит: <span lang="de">Unterstreichen Sie die Verben.</span> Спасибо, очень помог.</p>
+        <p class="p">Самое смешное: весь урок был на Imperativ. <b>Если бы эту форму тебе один раз объяснили по-русски, ты бы понимал половину урока.</b> И не сидел бы с лицом человека, которому позвонили из банка.</p>
+      </div>
+      <div class="les" id="les">
+        <div class="lh"><b>Урок без перевода</b>
+          <div class="seg" role="group" aria-label="Перевод" style="background:var(--bg)"><button type="button" data-t="0" aria-pressed="true">Без перевода</button><button type="button" data-t="1" aria-pressed="false">С переводом</button></div></div>
+        <ul>
+          <li><button class="say" type="button" data-say="Schlagen Sie das Buch auf Seite 42 auf." aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Schlagen <i class="pr">Sie</i> <i class="a" data-c="Akk">das</i> Buch auf Seite 42 <i class="pf">auf</i>.</p><p class="ru" data-ru="Откройте книгу на странице 42.">· · ·</p></div></li>
+          <li data-known="1"><button class="say" type="button" data-say="Hören Sie gut zu." aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Hören <i class="pr">Sie</i> gut <i class="pf">zu</i>.</p><p class="ru" data-ru="Слушайте внимательно.">Слушайте внимательно.</p></div></li>
+          <li data-known="1"><button class="say" type="button" data-say="Lesen Sie den Text." aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Lesen <i class="pr">Sie</i> <i class="a" data-c="Akk">den</i> Text.</p><p class="ru" data-ru="Прочитайте текст.">Прочитайте текст.</p></div></li>
+          <li><button class="say" type="button" data-say="Unterstreichen Sie die Verben." aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Unterstreichen <i class="pr">Sie</i> <i class="a" data-c="Akk">die</i> Verben.</p><p class="ru" data-ru="Подчеркните глаголы.">· · ·</p></div></li>
+          <li><button class="say" type="button" data-say="Ergänzen Sie die Sätze." aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Ergänzen <i class="pr">Sie</i> <i class="a" data-c="Akk">die</i> Sätze.</p><p class="ru" data-ru="Дополните предложения.">· · ·</p></div></li>
+          <li><button class="say" type="button" data-say="Arbeiten Sie zu zweit." aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Arbeiten <i class="pr">Sie</i> zu zweit.</p><p class="ru" data-ru="Работайте в парах.">· · ·</p></div></li>
+          <li><button class="say" type="button" data-say="Kreuzen Sie die richtige Antwort an." aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Kreuzen <i class="pr">Sie</i> <i class="a" data-c="Akk">die</i> richtige Antwort <i class="pf">an</i>.</p><p class="ru" data-ru="Отметьте правильный ответ.">· · ·</p></div></li>
+        </ul>
+        <div class="meterrow"><span>Понимаешь</span><span class="n" id="lesN">2 из 7</span></div>
+        <div class="meter"><i id="lesM" style="transform:scaleX(.2857);background:var(--lil2)"></i></div>
+      </div>
+    </div>
+
+    <p class="p">Поэтому я и сделал Stellas. <b>Вся грамматика там объяснена по-русски,</b> как эта страница. Чтобы на уроке ты слушал преподавателя и сразу понимал, чего он хочет.</p>
+
+    <div class="stats" style="margin-top:26px">
+      <div class="stat s1"><div class="big" data-count="340" data-suf="+">340+</div><p>гайдов от A0 до C1</p></div>
+      <div class="stat s2"><div class="big" data-count="7500" data-suf="+">7500+</div><p>слов с озвучкой и транскрипцией</p></div>
+      <div class="stat s3"><div class="big" data-count="100" data-suf="+">100+</div><p>студентов прошли разговорные клубы</p></div>
+    </div>
+
+    <h3 class="h3" style="margin:40px 0 14px">В каждом гайде <em>по грамматике</em></h3>
+    <div class="inside">
+      <div class="card hov"><svg class="ic"><use href="#i-book-open"/></svg><b>Объяснение</b><p>По-русски, по шагам, с примерами.</p></div>
+      <div class="card hov"><svg class="ic"><use href="#i-clapperboard"/></svg><b>Видео</b><p>Тема разобрана на видео.</p></div>
+      <div class="card hov"><svg class="ic"><use href="#i-pen"/></svg><b>Упражнение</b><p>Сразу закрепить, пока свежо.</p></div>
+      <div class="card hov"><svg class="ic"><use href="#i-circle-check"/></svg><b>Ответы с разбором</b><p>Почему ответ именно такой.</p></div>
+    </div>
+
+    <div class="lvls" style="margin-top:14px">
+      <h3 class="h3" style="margin-bottom:18px">От A0 до C1. <em>Две платформы</em></h3>
+      <div class="bars" id="bars">
+        <div class="bar"><div class="col" style="height:30%"><svg class="ic"><use href="#i-book-open"/></svg></div><b>A0</b></div>
+        <div class="bar"><div class="col" style="height:44%"><svg class="ic"><use href="#i-graduation-cap"/></svg></div><b>A1</b></div>
+        <div class="bar"><div class="col" style="height:58%"><svg class="ic"><use href="#i-graduation-cap"/></svg></div><b>A2</b></div>
+        <div class="bar b"><div class="col" style="height:72%"><svg class="ic"><use href="#i-graduation-cap"/></svg></div><b>B1</b></div>
+        <div class="bar b"><div class="col" style="height:86%"><svg class="ic"><use href="#i-graduation-cap"/></svg></div><b>B2</b></div>
+        <div class="bar b"><div class="col" style="height:100%"><svg class="ic"><use href="#i-graduation-cap"/></svg></div><b>C1</b></div>
+      </div>
+      <div class="brk"><span>A0–A2 · 20 €</span><span>B1–C1 · 20 €</span></div>
+      <p class="lvnote"><svg class="ic"><use href="#i-graduation-cap"/></svg> на уровне есть подготовка к экзамену · вместе A0–C1 за <span class="n">30 €</span> вместо 40 €</p>
+    </div>
+
+    <div class="feat" style="margin-top:40px">
+      <div class="mock grey" style="padding:0"><img src="media/mock-mac-a0.webp" alt="Ноутбук с главной страницей платформы Stellas A0–A2 в Notion" width="1600" height="1067" loading="lazy"></div>
+      <ul class="list">
+        <li><svg class="ic"><use href="#i-layers"/></svg><span><b>340+ гайдов A0–C1.</b> Объяснение, видео, упражнение, ответы с разбором.</span></li>
+        <li><svg class="ic"><use href="#i-audio-lines"/></svg><span><b>7500+ слов</b> с озвучкой и транскрипцией.</span></li>
+        <li><svg class="ic"><use href="#i-clapperboard"/></svg><span><b>Фильмы, книги, подкасты,</b> отсортированные по уровню.</span></li>
+        <li><svg class="ic"><use href="#i-chart-line"/></svg><span><b>Умный трекер в Notion,</b> флеш-карты, диалоги, упражнения, экзамены.</span></li>
+        <li><svg class="ic"><use href="#i-route"/></svg><span><b>Что учить сначала</b> и блок для поиска работы в Германии.</span></li>
+        <li><svg class="ic"><use href="#i-wifi-off"/></svg><span><b>Сделана в Notion.</b> Работает офлайн в приложении на телефоне и ноутбуке.</span></li>
+      </ul>
+    </div>
+
+    <div class="gal three" style="margin-top:14px">
+      <figure class="shot" style="margin:0"><div class="browser"><div class="bar2"><i></i><i></i><i></i><span>Stellas · Грамматика</span></div><img src="media/n-a0-grammar.webp" alt="Раздел Грамматика на платформе" width="836" height="526" loading="lazy"></div><figcaption class="cap"><b>Грамматика.</b> Гайды по порядку, от алфавита до C1.</figcaption></figure>
+      <figure class="shot" style="margin:0"><div class="browser"><div class="bar2"><i></i><i></i><i></i><span>Stellas · Лексика</span></div><img src="media/n-a0-lexik.webp" alt="Раздел Лексика с темами" width="836" height="526" loading="lazy"></div><figcaption class="cap"><b>Лексика по темам.</b> Еда, ресторан, семья, работа.</figcaption></figure>
+      <figure class="shot" style="margin:0"><div class="browser"><div class="bar2"><i></i><i></i><i></i><span>Stellas · Повторение слов</span></div><img src="media/n-a0-srs.webp" alt="Система интервальных повторений слов" width="862" height="540" loading="lazy"></div><figcaption class="cap"><b>Флеш-карты.</b> Слова сами возвращаются, когда пора повторить.</figcaption></figure>
+      <figure class="shot" style="margin:0"><div class="browser"><div class="bar2"><i></i><i></i><i></i><span>Stellas · Прогресс</span></div><img src="media/n-a0-progress.webp" alt="Трекер прогресса по темам" width="836" height="526" loading="lazy"></div><figcaption class="cap"><b>Трекер.</b> Что прошёл, что повторить, где застрял.</figcaption></figure>
+      <figure class="shot" style="margin:0"><div class="browser"><div class="bar2"><i></i><i></i><i></i><span>Stellas · A0–A1–A2</span></div><img src="media/n-a0-home.webp" alt="Главная страница платформы A0–A2" width="862" height="540" loading="lazy"></div><figcaption class="cap"><b>Главная A0–A2.</b> Ресурсы, заметки, таймер занятий.</figcaption></figure>
+      <figure class="shot" style="margin:0"><div class="browser"><div class="bar2"><i></i><i></i><i></i><span>Stellas · B1–B2–C1</span></div><img src="media/n-b1-home.webp" alt="Главная страница платформы B1–C1" width="836" height="526" loading="lazy"></div><figcaption class="cap"><b>B1–C1.</b> Мультфильмы, фильмы, подкасты, книги по уровню.</figcaption></figure>
+    </div>
+
+    <div class="g2" style="margin-top:14px;align-items:stretch">
+      <div class="mock lil"><img src="media/mock-phones-dark.webp" alt="Платформа Stellas в приложении Notion на двух телефонах" width="1600" height="947" loading="lazy"></div>
+      <figure class="review" style="margin:0"><img src="media/rv2-a2-b2.webp" alt="Отзыв: начинал с A2, нужно было подтянуться до B2, с помощью курса смог" width="603" height="208" loading="lazy"><figcaption class="who"><svg class="ic"><use href="#i-message-circle"/></svg> Отзыв студента, переписка</figcaption>
+        <div class="row" style="margin-top:6px"><a class="btn lime" href="https://app.lava.top/801303618?tabId=products&sort=published" target="_blank" rel="noopener">Забрать платформу <svg class="ic"><use href="#i-arrow-right"/></svg></a><a class="btn out" href="https://t.me/stellasdeutsch" target="_blank" rel="noopener"><svg class="ic"><use href="#i-tg"/></svg> Спросить в Telegram</a></div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<div class="ribbon" aria-hidden="true">
+  <svg viewBox="0 0 1200 220" preserveAspectRatio="none">
+    <path id="rb3" d="M-40,150 C200,30 420,60 620,130 S980,200 1240,70" fill="none" stroke="#E34A21" stroke-width="62" stroke-linecap="round"/>
+    <text dy="10" fill="#fff"><textPath href="#rb3" class="rbt" startOffset="0">Lesen Sie! · Hören Sie zu! · Schreiben Sie! · Sprechen Sie! · Kreuzen Sie an! · Lesen Sie! · Hören Sie zu! · Schreiben Sie!</textPath></text>
+  </svg>
+</div>
+
+<section id="pl2">
+  <div class="wrap">
+    <div class="head split">
+      <h2 class="h">Завалил один модуль. <em>Пересдаёшь и платишь снова</em></h2>
+      <div>
+        <p class="p">Экзамен делится на модули: <b lang="de">Lesen, Hören, Schreiben, Sprechen.</b> На Goethe с уровня B1 каждый модуль сдаётся отдельно. Не добрал баллов в одном, снова записываешься, ждёшь дату и платишь за пересдачу.</p>
+        <p class="p">Сумму называть не буду. Кто пересдавал, помнит её лучше, чем номер своей квартиры.</p>
+      </div>
+    </div>
+    <div class="g2">
+      <div class="card lime hov"><div class="kind"><span class="dot" style="background:#fff"><svg class="ic"><use href="#i-doc"/></svg></span>Imperativ в заданиях</div><p class="p sm" style="margin:0;color:var(--ink2)">Каждое задание на экзамене начинается с команды: <b lang="de">Lesen Sie die Texte. Kreuzen Sie an. Schreiben Sie eine E-Mail.</b> Не понял команду, потерял баллы ещё до ответа.</p></div>
+      <div class="card org hov"><div class="kind"><span class="dot" style="background:#fff;color:var(--org)"><svg class="ic"><use href="#i-mic"/></svg></span>Imperativ в Sprechen</div><p class="p sm" style="margin:0;color:#ffe3da">Goethe A1 и telc A1, устная часть, <b style="color:#fff" lang="de">Teil 3: Bitten formulieren und darauf reagieren.</b> Карточка с картинкой, ты просишь, партнёр реагирует. Чистый Imperativ.</p></div>
+    </div>
+    <p class="p">Поэтому внутри платформы есть подготовка к экзаменам. <b>Goethe, telc и DTZ, ÖSD.</b> Каждый модуль отдельно, пробники с разбором, тренажёры, квизы и раздел "Мои ошибки".</p>
+
+    <div class="exams" style="margin-top:24px">
+      <div class="exm x1"><span class="nm">Goethe</span><div class="big" data-count="150">150</div><p>гайдов, A1–C2</p></div>
+      <div class="exm x2"><span class="nm">telc и DTZ</span><div class="big" data-count="129">129</div><p>гайдов, A1–C2</p></div>
+      <div class="exm x3"><span class="nm">ÖSD</span><div class="big" data-count="90">90</div><p>гайдов, A1–C2</p></div>
+    </div>
+    <div class="pcount" style="margin-top:12px">
+      <div><b data-count="156">156</b><span>пробников с разбором</span></div>
+      <div><b data-count="161">161</b><span>гайд с тренажёрами</span></div>
+      <div><b data-count="175">175</b><span>гайдов с квизами</span></div>
+    </div>
+
+    <div class="phonebox" style="margin-top:40px">
+      <div class="phone"><video class="vid" muted loop playsinline preload="none" data-poster="media/exam-modules.jpg" aria-label="Экраны подготовки к экзамену по модулям" width="400" height="712"><source src="media/exam-modules.mp4" type="video/mp4"></video></div>
+      <div>
+        <h3 class="h3">Каждый модуль <em>отдельно</em></h3>
+        <p class="p sm">Выбрал экзамен, выбрал уровень, тренируешь только то, где проседаешь.</p>
+        <div class="mods" style="margin-top:16px">
+          <div class="mod"><svg class="ic"><use href="#i-book-open"/></svg><b lang="de">Lesen</b><p>Тексты и задания по частям.</p></div>
+          <div class="mod"><svg class="ic"><use href="#i-head"/></svg><b lang="de">Hören</b><p>Аудио и тренировки по частям.</p></div>
+          <div class="mod"><svg class="ic"><use href="#i-pen"/></svg><b lang="de">Schreiben</b><p>Письма и тренажёр с таймером.</p></div>
+          <div class="mod"><svg class="ic"><use href="#i-mic"/></svg><b lang="de">Sprechen</b><p>Три части, фразы, диалоги с озвучкой.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="gal" style="margin-top:30px">
+      <figure class="shot" style="margin:0"><div class="browser"><div class="bar2"><i></i><i></i><i></i><span>Stellas · Экзамены</span></div><img src="media/ex-home.webp" alt="Выбор экзамена: Goethe, telc, ÖSD" width="1100" height="688" loading="lazy"></div><figcaption class="cap"><b>Выбор экзамена.</b> Goethe, telc, ÖSD, потом уровень.</figcaption></figure>
+      <figure class="shot" style="margin:0"><div class="browser"><div class="bar2"><i></i><i></i><i></i><span>Stellas · Goethe A1 Sprechen</span></div><img src="media/ex-sprechen.webp" alt="Гайд Goethe A1 Sprechen, часть 3: просьба и реакция" width="1100" height="688" loading="lazy"></div><figcaption class="cap"><b>Goethe A1 Sprechen.</b> Teil 3, просьба и реакция. Как раз тема этой страницы.</figcaption></figure>
+      <figure class="shot" style="margin:0"><div class="browser"><div class="bar2"><i></i><i></i><i></i><span>Stellas · Пробник A1</span></div><img src="media/ex-probnik.webp" alt="Пробный экзамен Start Deutsch 1 на одной странице" width="1100" height="688" loading="lazy"></div><figcaption class="cap"><b>Пробник целиком.</b> Hören, Lesen, Schreiben, Sprechen на одной странице.</figcaption></figure>
+      <figure class="shot" style="margin:0"><div class="browser"><div class="bar2"><i></i><i></i><i></i><span>Stellas · Тренировка Hören</span></div><img src="media/ex-trener.webp" alt="Тренировка Hören A1, 30 заданий" width="1100" height="688" loading="lazy"></div><figcaption class="cap"><b>Тренажёр Hören.</b> 30 заданий на слух.</figcaption></figure>
+    </div>
+
+    <div class="g2" style="margin-top:14px">
+      <div class="mock sky"><img src="media/mock-phones-exam.webp" alt="Раздел Экзамен на платформе в телефоне" width="1078" height="809" loading="lazy"></div>
+      <figure class="shot" style="margin:0"><div class="browser"><div class="bar2"><i></i><i></i><i></i><span>Stellas · Экзамены</span></div><img src="media/n-a0-exams.webp" alt="Раздел Экзамены в Notion: Goethe A1, A2, B1, B2, C1" width="836" height="526" loading="lazy"></div><figcaption class="cap"><b>Раздел "Экзамены"</b> прямо на платформе, по уровням.</figcaption></figure>
+    </div>
+
+    <div class="g2" style="margin-top:40px;align-items:center">
+      <div>
+        <h3 class="h3">Мои ошибки. <em>Повторяешь только их</em></h3>
+        <p class="p sm">Ошибся в квизе, и вопрос сам попадает в "Мои ошибки". Потом повторяешь только этот список. Ответил правильно, вопрос уходит. <b>Остаётся ровно то, что ты пока не знаешь.</b></p>
+      </div>
+      <div class="err" id="errScene">
+        <div class="qz"><p><span lang="de">____ Sie bitte langsamer!</span> <span class="small">(sprechen)</span></p>
+          <div class="opts" lang="de"><span class="opt" id="eA">Sprichst</span><span class="opt" id="eB">Sprechen</span><span class="opt" id="eC">Spricht</span></div></div>
+        <div class="box"><div class="hd">Мои ошибки <span id="eN">0</span></div><div id="eList"></div></div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:14px">
+      <h3 class="h3">Интерактивные гайды в Gemini <em>по темам B1–C1</em></h3>
+      <div class="gem" style="margin-top:14px">
+        <div><b>Словарь</b>20+ слов и 15 фраз, транскрипция, озвучка</div>
+        <div><b>Текст</b>Аутентичный, перевод по клику</div>
+        <div><b>Диалоги</b>3 диалога по теме</div>
+        <div><b>Тест</b>6 вопросов с разбором</div>
+        <div><b>Чат</b>ИИ-собеседник для практики</div>
+      </div>
+    </div>
+
+    <div class="g2" style="margin-top:14px;align-items:stretch">
+      <figure class="review" style="margin:0"><img src="media/rv2-ekzamen-b1.webp" alt="Отзыв: вчера сдала экзамен по немецкому B1, с вами приятно и легко заниматься" width="776" height="168" loading="lazy"><figcaption class="who"><svg class="ic"><use href="#i-message-circle"/></svg> Отзыв студентки после B1</figcaption></figure>
+      <div class="card lil hov" style="display:grid;gap:12px;align-content:center"><p class="p sm" style="margin:0;color:var(--ink2)">Подготовка к экзаменам <b>часть платформы.</b> Отдельно её покупать не надо.</p><div class="row"><a class="btn" href="https://app.lava.top/801303618?tabId=products&sort=published" target="_blank" rel="noopener">Забрать платформу <svg class="ic"><use href="#i-arrow-right"/></svg></a></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="night">
+  <div class="wrap">
+    <div class="head split">
+      <h2 class="h">Первый вечер <em>после покупки</em></h2>
+      <p class="p">Без мотивационных речей. Просто что ты делаешь, когда открыл платформу.</p>
+    </div>
+    <ol class="night">
+      <li><p>Открываешь блок <b>"Что учить сначала"</b>. Он говорит, с какой темы начать твой уровень.</p></li>
+      <li><p>Первый гайд: <b>объяснение, видео, упражнение</b>, потом ответы с разбором.</p></li>
+      <li><p>Пять минут на <b>флеш-карты</b>. Слова с озвучкой, нажал и услышал.</p></li>
+      <li><p>Отмечаешь тему в <b>трекере</b>. Завтра он покажет, что повторить.</p></li>
+      <li><p>Если цель экзамен, открываешь <b>пробник</b> и смотришь, где теряешь баллы.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="price">
+  <div class="wrap">
+    <div class="head split">
+      <h2 class="h">Цена. <em>Один раз и навсегда</em></h2>
+      <p class="p">Один платёж, доступ навсегда, обновления бесплатно. <b>Подписки нет.</b></p>
+    </div>
+    <div class="prices">
+      <div class="price"><span class="nm">A0–A2</span><div class="cost">20 €</div><ul><li><svg class="ic"><use href="#i-circle-check"/></svg>С нуля до A2</li><li><svg class="ic"><use href="#i-circle-check"/></svg>Грамматика, слова с озвучкой, фильмы по уровню</li><li><svg class="ic"><use href="#i-circle-check"/></svg>Трекер, флеш-карты, диалоги</li></ul><a class="btn out" href="https://app.lava.top/801303618?tabId=products&sort=published" target="_blank" rel="noopener">Выбрать A0–A2</a></div>
+      <div class="price best"><span class="flag">Выгоднее всего</span><span class="nm">A0–C1, обе платформы</span><div class="cost">30 € <s>40 €</s></div><ul><li><svg class="ic"><use href="#i-circle-check"/></svg>340+ гайдов от A0 до C1</li><li><svg class="ic"><use href="#i-circle-check"/></svg>7500+ слов, экзамены, трекер, флеш-карты</li><li><svg class="ic"><use href="#i-gift"/></svg>В подарок: платформа A0–A2 на украинском</li></ul><a class="btn lime big" href="https://app.lava.top/801303618?tabId=products&sort=published" target="_blank" rel="noopener">Забрать A0–C1 за 30 € <svg class="ic"><use href="#i-arrow-right"/></svg></a></div>
+      <div class="price"><span class="nm">B1–C1</span><div class="cost">20 €</div><ul><li><svg class="ic"><use href="#i-circle-check"/></svg>От B1 до C1</li><li><svg class="ic"><use href="#i-circle-check"/></svg>Гайды в Gemini по темам экзаменов B1–C1</li><li><svg class="ic"><use href="#i-circle-check"/></svg>Трекер, флеш-карты, диалоги</li></ul><a class="btn out" href="https://app.lava.top/801303618?tabId=products&sort=published" target="_blank" rel="noopener">Выбрать B1–C1</a></div>
+    </div>
+
+    <div class="faq" style="margin-top:30px">
+      <details><summary>Это подписка? <svg class="ic"><use href="#i-plus"/></svg></summary><p>Нет. Платишь один раз, доступ остаётся навсегда, обновления бесплатно.</p></details>
+      <details><summary>Работает без интернета? <svg class="ic"><use href="#i-plus"/></svg></summary><p>Да. Платформа сделана в Notion и работает офлайн в приложении на телефоне и ноутбуке.</p></details>
+      <details><summary>Я никогда не работал в Notion. Разберусь? <svg class="ic"><use href="#i-plus"/></svg></summary><p>Там нечего настраивать: открываешь страницу и листаешь. Если застрянешь, напиши в Telegram, подскажу.</p></details>
+      <details><summary>С какого уровня начинать? <svg class="ic"><use href="#i-plus"/></svg></summary><p>Внутри есть блок "Что учить сначала". Или напиши мне свой уровень и цель, скажу, какая платформа тебе нужна.</p></details>
+      <details><summary>Экзамены покупаются отдельно? <svg class="ic"><use href="#i-plus"/></svg></summary><p>Нет. Подготовка к Goethe, telc и DTZ, ÖSD часть платформы.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="chain">
+  <div class="wrap">
+    <div class="chain">
+      <h2 class="h">Последний Imperativ <em>этой страницы</em></h2>
+      <ol>
+        <li><div class="ex"><button class="say" type="button" data-say="Öffne die Plattform." aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Öffn<i class="e" style="color:var(--lime)">e</i> die Plattform.</p><p class="ru">Открой платформу. (Основа на -n после согласной, поэтому -e.)</p></div></div></li>
+        <li><div class="ex"><button class="say" type="button" data-say="Lern jeden Tag zehn Minuten." aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Lern jeden Tag zehn Minuten.</p><p class="ru">Учи каждый день по десять минут. (du lernst минус du и -st.)</p></div></div></li>
+        <li><div class="ex"><button class="say" type="button" data-say="Vergiss nicht zu üben." aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de">Verg<span style="background:var(--lime);color:var(--ink);border-radius:6px;padding:0 .08em">i</span>ss nicht zu üben.</p><p class="ru">Не забывай практиковаться. (Первая мина: e → i.)</p></div></div></li>
+      </ol>
+      <p class="p">Три команды, три правила с этой страницы. Да, ты меня раскусил. <b>Это была реклама.</b> Но грамматически безупречная.</p>
+      <div class="row"><a class="btn lime big" href="https://app.lava.top/801303618?tabId=products&sort=published" target="_blank" rel="noopener">Забрать A0–C1 за 30 € <svg class="ic"><use href="#i-arrow-right"/></svg></a><a class="btn out" style="color:#fff;box-shadow:inset 0 0 0 1.5px #fff" href="https://t.me/stellasdeutsch" target="_blank" rel="noopener"><svg class="ic"><use href="#i-tg"/></svg> Вопрос в Telegram</a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap"><span>Stellas · немецкий по-русски</span><span>Гайд: Imperativ · 2026</span></div></footer>
+
+
+<div class="dock" id="dock" aria-hidden="true">
+  <p><b>30 €</b>A0–C1 · навсегда</p>
+  <a class="btn lime" href="https://app.lava.top/801303618?tabId=products&sort=published" target="_blank" rel="noopener" tabindex="-1">Забрать платформу</a>
+</div>
+
+
+<script>
+function kommInit(){
+  var $ = function(s, r){ return (r||document).querySelector(s); };
+  var $$ = function(s, r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); };
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var G = window.gsap && window.ScrollTrigger ? window.gsap : null;
+  if(G){ try{ G.registerPlugin(ScrollTrigger); }catch(e){ G = null; } }
+  var A = G && !reduce;
+  var t0 = Date.now();
+
+  /* ---------- speech ---------- */
+  var tts = 'speechSynthesis' in window;
+  if(!tts) document.documentElement.classList.add('no-tts');
+  var deVoice = null;
+  function pickVoice(){ try{ var v = speechSynthesis.getVoices(); deVoice = v.find(function(x){ return /^de/i.test(x.lang); }) || null; }catch(e){} }
+  if(tts){ pickVoice(); try{ speechSynthesis.onvoiceschanged = pickVoice; }catch(e){} }
+  function say(text, btn){
+    if(!tts || !text) return;
+    try{
+      speechSynthesis.cancel();
+      var u = new SpeechSynthesisUtterance(text);
+      u.lang = 'de-DE'; u.rate = .88; if(deVoice) u.voice = deVoice;
+      if(btn){ btn.classList.add('on'); u.onend = u.onerror = function(){ btn.classList.remove('on'); }; }
+      speechSynthesis.speak(u);
+    }catch(e){}
+  }
+  window.__say = say;
+  document.addEventListener('click', function(e){
+    var b = e.target.closest('[data-say]');
+    if(!b) return;
+    if(b.classList.contains('flip')) b.classList.toggle('on');
+    say(b.dataset.say, b.classList.contains('say') ? b : null);
+  });
+
+  function whenVisible(el, on, off, th){
+    if(!el) return;
+    if(!('IntersectionObserver' in window)){ on(); return; }
+    new IntersectionObserver(function(es){ es.forEach(function(en){ en.isIntersecting ? on() : (off && off()); }); }, {threshold:th||.25}).observe(el);
+  }
+  function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;'); }
+
+  /* ---------- progress + menu ---------- */
+  var prog = $('#prog'), ticking = false;
+  function upd(){ var h = document.documentElement; var m = h.scrollHeight - h.clientHeight; prog.style.transform = 'scaleX(' + (m > 0 ? Math.min(1, h.scrollTop / m) : 0) + ')'; ticking = false; }
+  window.addEventListener('scroll', function(){ if(!ticking){ ticking = true; requestAnimationFrame(upd); } }, {passive:true});
+  upd();
+  var menu = $('#menu'), mBtn = $('#menuBtn');
+  function openMenu(){ menu.classList.add('open'); $('#menuClose').focus(); }
+  function closeMenu(){ menu.classList.remove('open'); mBtn.focus({preventScroll:true}); }
+  mBtn.addEventListener('click', openMenu);
+  $('#menuClose').addEventListener('click', closeMenu);
+  menu.addEventListener('click', function(e){ if(e.target === menu) closeMenu(); if(e.target.closest('a')) menu.classList.remove('open'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && menu.classList.contains('open')) closeMenu(); });
+  if('IntersectionObserver' in window){
+    var links = $$('#menuList a');
+    var io = new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting){ links.forEach(function(a){ a.classList.toggle('cur', a.getAttribute('href') === '#' + en.target.id); }); } }); }, {rootMargin:'-45% 0px -50% 0px'});
+    links.forEach(function(a){ var s = $(a.getAttribute('href')); if(s) io.observe(s); });
+  }
+
+  /* ---------- hero + generic reveals ---------- */
+  if(A){
+    G.from('#heroT', {y:40, duration:1, ease:'power3.out'});
+    G.from('.hero .stk', {scale:0, rotation:-30, duration:.7, ease:'back.out(2)', stagger:.12, delay:.3});
+    G.from('.circ', {y:-90, scale:.55, rotation:function(i){ return [-14,12,-8][i]; }, duration:1.1, ease:'back.out(1.5)', stagger:.14, onComplete:function(){
+      var fl = G.to('.circ', {y:'+=12', duration:2.6, ease:'sine.inOut', yoyo:true, repeat:-1, stagger:.5});
+      whenVisible($('#circles'), function(){ fl.play(); }, function(){ fl.pause(); }, .05);
+    }});
+    $$('.ribbon').forEach(function(rb, i){
+      var tw = G.fromTo($('.rbt', rb), {attr:{startOffset:'0%'}}, {attr:{startOffset:'-48%'}, duration:34 + i*6, ease:'none', repeat:-1});
+      tw.pause();
+      whenVisible(rb, function(){ tw.play(); }, function(){ tw.pause(); }, 0);
+    });
+    $$('section .h').forEach(function(h){ if(h.id === 'heroT') return; G.from(h, {y:46, duration:.9, ease:'power3.out', scrollTrigger:{trigger:h, start:'top 92%', once:true}}); });
+    ScrollTrigger.batch('.g4>.card, .g3>.card, .g2>.card, .signs>.flip, .deck>.flip, .board>.plate, .night li, .inside .card, .gal .shot, .mods .mod, .cheat .card, .exm, .pcount div, .stat, .price, .parts .card, .gem div, .faq details', {
+      start:'top 92%', once:true,
+      onEnter:function(b){ G.from(b, {y:56, rotation:function(i){ return i % 2 ? 1.5 : -1.5; }, duration:.85, ease:'power3.out', stagger:.08}); }
+    });
+    ScrollTrigger.batch('#tbl tbody tr', {start:'top 94%', once:true, onEnter:function(b){ G.from(b, {x:-40, rotation:-1, duration:.6, ease:'power3.out', stagger:.07}); }});
+    var bars = $$('#bars .col');
+    if(bars.length) G.from(bars, {scaleY:0, duration:1, ease:'power3.out', stagger:.12, scrollTrigger:{trigger:'#bars', start:'top 85%', once:true}});
+  }
+
+  /* ---------- counters ---------- */
+  $$('[data-count]').forEach(function(el){
+    if(!A) return;
+    var n = +el.dataset.count, suf = el.dataset.suf || '', o = {v:0};
+    el.textContent = '0' + suf;
+    whenVisible(el, function(){ if(el._d) return; el._d = 1; G.to(o, {v:n, duration:1.6, ease:'power2.out', onUpdate:function(){ el.textContent = Math.round(o.v) + suf; }}); }, null, .4);
+  });
+
+  /* ---------- block machine (FLIP) ---------- */
+  function render(box, items){
+    var old = {};
+    $$('.blk', box).forEach(function(el){ old[el.dataset.k] = el.getBoundingClientRect(); });
+    box.innerHTML = items.map(function(i){ return '<span class="blk ' + (i.c||'') + '" data-k="' + i.k + '">' + i.t + '</span>'; }).join('');
+    if(!A) return;
+    $$('.blk', box).forEach(function(el){
+      var o = old[el.dataset.k], n = el.getBoundingClientRect();
+      if(o) G.fromTo(el, {x:o.left - n.left, y:o.top - n.top}, {x:0, y:0, duration:.65, ease:'power3.inOut'});
+      else G.from(el, {scale:.4, rotation:-12, duration:.55, ease:'back.out(2)'});
+    });
+  }
+  function killThen(box, keys, done){
+    var els = $$('.blk', box).filter(function(el){ return keys.indexOf(el.dataset.k) > -1; });
+    if(!A || !els.length){ done(); return; }
+    G.to(els, {y:-36, scale:.2, rotation:-20, duration:.38, ease:'power2.in', stagger:.05, onComplete:done});
+  }
+  function player(box, getSteps, onStep){
+    var i = 0, t = null, live = false, steps = getSteps();
+    function show(k){
+      var s = steps[k], prev = steps[k-1];
+      var keep = s.items.map(function(x){ return x.k; });
+      var gone = prev ? prev.items.map(function(x){ return x.k; }).filter(function(x){ return keep.indexOf(x) < 0; }) : [];
+      killThen(box, gone, function(){ render(box, s.items); });
+      onStep(k, s);
+    }
+    function tick(){ show(i); var d = steps[i].d || 1300; i = (i + 1) % steps.length; t = setTimeout(tick, d); }
+    function stop(){ clearTimeout(t); t = null; }
+    return {
+      reset:function(){ stop(); steps = getSteps(); i = 0; if(!A){ show(steps.length - 1); return; } if(live) tick(); else show(steps.length - 1); },
+      start:function(){ live = true; if(!A){ show(steps.length - 1); return; } if(!t){ steps = getSteps(); i = 0; tick(); } },
+      stop:function(){ live = false; stop(); }
+    };
+  }
+
+  var VB = {
+    kommen:{du:['komm','st','Komm'], ihr:['komm','t','Komm'], Sie:['komm','en','Komm'], ru:['приходи','приходите','приходите (вежливо)']},
+    nehmen:{du:['n<i class="v">i</i>mm','st','N<i class="v">i</i>mm'], ihr:['nehm','t','Nehm'], Sie:['nehm','en','Nehm'], ru:['возьми','возьмите','возьмите (вежливо)'], note:'Первая мина: гласная i из du nimmst остаётся и в Imperativ.'},
+    fahren:{du:['f<i class="v">ä</i>hr','st','Fahr'], ihr:['fahr','t','Fahr'], Sie:['fahr','en','Fahr'], ru:['езжай','езжайте','езжайте (вежливо)'], note:'Вторая мина: умлаут из du fährst уходит. Fahr!'},
+    arbeiten:{du:['arbeit','est','Arbeit'], ihr:['arbeit','et','Arbeit'], Sie:['arbeit','en','Arbeit'], ru:['работай','работайте','работайте (вежливо)'], note:'Основа на -t, поэтому на конце остаётся -e: Arbeite!'},
+    sein:{ru:['будь','будьте','будьте (вежливо)'], note:'sein живёт по своим правилам: Sei! Seid! Seien Sie! Просто запомни.'}
+  };
+  var mf = 'du', mv = 'kommen';
+  function plain(h){ return h.replace(/<[^>]+>/g, ''); }
+  function machSteps(){
+    var v = VB[mv], P = {k:'p', t:mf, c:'pr'}, B = {k:'b', t:'!', c:'blk bang'.replace('blk ','')};
+    B = {k:'b', t:'!', c:'bang'};
+    var res, st;
+    if(mv === 'sein'){
+      var form = {du:'bist', ihr:'seid', Sie:'sind'}[mf];
+      if(mf === 'du'){ res = 'Sei!'; st = [[P,{k:'s',t:'bist'}],[{k:'p',t:'du',c:'pr x'},{k:'s',t:'bist',c:'x'}],[{k:'n',t:'Sei'},B]]; }
+      else if(mf === 'ihr'){ res = 'Seid!'; st = [[P,{k:'s',t:'seid'}],[{k:'p',t:'ihr',c:'pr x'},{k:'s',t:'seid'}],[{k:'s',t:'Seid'},B]]; }
+      else { res = 'Seien Sie!'; st = [[P,{k:'s',t:'sind'}],[{k:'p',t:'Sie',c:'pr mv'},{k:'s',t:'sind',c:'x'}],[{k:'n',t:'Seien'},{k:'p',t:'Sie',c:'pr'},B]]; }
+      return {res:res, from:mf + ' ' + form, items:st};
+    }
+    var f = v[mf];
+    if(mf === 'du'){
+      var tail = mv === 'arbeiten' ? [{k:'x',t:'e',c:'e'}] : [];
+      res = plain(f[2]) + (mv === 'arbeiten' ? 'e' : '') + '!';
+      st = [[P,{k:'s',t:f[0]},{k:'e',t:f[1],c:'e'}],[{k:'p',t:'du',c:'pr x'},{k:'s',t:f[0]},{k:'e',t:f[1],c:'e x'}],[{k:'s',t:f[2]}].concat(tail,[B])];
+    } else if(mf === 'ihr'){
+      res = plain(f[2]) + f[1] + '!';
+      st = [[P,{k:'s',t:f[0]},{k:'e',t:f[1],c:'e'}],[{k:'p',t:'ihr',c:'pr x'},{k:'s',t:f[0]},{k:'e',t:f[1],c:'e'}],[{k:'s',t:f[2]},{k:'e',t:f[1],c:'e'},B]];
+    } else {
+      res = plain(f[2]) + f[1] + ' Sie!';
+      st = [[P,{k:'s',t:f[0]},{k:'e',t:f[1],c:'e'}],[{k:'p',t:'Sie',c:'pr mv'},{k:'s',t:f[0]},{k:'e',t:f[1],c:'e'}],[{k:'s',t:f[2]},{k:'e',t:f[1],c:'e'},{k:'p',t:'Sie',c:'pr'},B]];
+    }
+    return {res:res, from:mf + ' ' + plain(f[0]) + f[1], items:st};
+  }
+  var STEPTXT = {
+    du:['Берёшь du-форму: <b lang="de">{from}</b>', 'Убираешь <b>du</b> и окончание <b class="e">-st</b>', 'Готово: <b lang="de">{res}</b>'],
+    ihr:['Берёшь ihr-форму: <b lang="de">{from}</b>', 'Убираешь <b>ihr</b>. Окончание остаётся', 'Готово: <b lang="de">{res}</b>'],
+    Sie:['Берёшь Sie-форму: <b lang="de">{from}</b>', 'Меняешь местами: глагол вперёд, <b>Sie</b> после', 'Готово: <b lang="de">{res}</b>']
+  };
+  var mBox = $('#mBlocks');
+  if(mBox){
+    var mData = null;
+    var mp = player(mBox, function(){
+      mData = machSteps();
+      return mData.items.map(function(it, k){ return {items:it, d:[1100, 1500, 2600][k]}; });
+    }, function(k){
+      var tx = STEPTXT[mf].slice();
+      if(mv === 'sein') tx[1] = 'Форма своя. Её не строят, её запоминают';
+      if(mv === 'arbeiten' && mf === 'du') tx[1] = 'Убираешь <b>du</b> и <b class="e">-st</b>, а <b class="e">-e</b> оставляешь';
+      ['#st1','#st2','#st3'].forEach(function(id, j){ $(id).innerHTML = tx[j].replace('{from}', esc(mData.from)).replace('{res}', esc(mData.res)); });
+      $$('#mSteps li').forEach(function(li, j){ li.classList.toggle('cur', A ? j === k : false); });
+      var ru = VB[mv].ru[{du:0, ihr:1, Sie:2}[mf]];
+      $('#mCap').innerHTML = k === 2 ? 'Готово: <b lang="de">' + esc(mData.res) + '</b> (' + ru + ')' : (k === 0 ? 'Исходная форма' : 'Ломаем');
+      $('#mSay').dataset.say = mData.res;
+      var note = VB[mv].note && (mf === 'du' || mv === 'sein') ? VB[mv].note : '';
+      $('#mMine').hidden = !note; $('#mMineT').textContent = note;
+    });
+    $$('#mach [data-f]').forEach(function(b){ b.addEventListener('click', function(){ mf = b.dataset.f; $$('#mach [data-f]').forEach(function(x){ x.setAttribute('aria-pressed', x === b); }); mp.reset(); }); });
+    $$('#mach [data-vb]').forEach(function(b){ b.addEventListener('click', function(){ mv = b.dataset.vb; $$('#mach [data-vb]').forEach(function(x){ x.setAttribute('aria-pressed', x === b); }); mp.reset(); }); });
+    mp.reset();
+    whenVisible($('#mach'), function(){ mp.start(); }, function(){ mp.stop(); }, .3);
+  }
+
+  /* ---------- separable verbs ---------- */
+  var SEP = [
+    {inf:['auf','machen'], st:['Mach','auf'], full:['Mach','das Fenster','auf'], ru:'Открой окно!'},
+    {inf:['an','rufen'], st:['Ruf','an'], full:['Ruf','mich morgen','an'], ru:'Позвони мне завтра!'},
+    {inf:['zu','hören'], st:['Hör','zu'], full:['Hör','gut','zu'], ru:'Слушай внимательно!'},
+    {inf:['auf','stehen'], st:['Steh','auf'], full:['Steh','endlich','auf'], ru:'Вставай уже!'}
+  ];
+  var si = 0, sBox = $('#sBlocks');
+  if(sBox){
+    var sp = player(sBox, function(){
+      var s = SEP[si];
+      return [
+        {items:[{k:'p',t:s.inf[0],c:'pf'},{k:'v',t:s.inf[1]}], d:1200},
+        {items:[{k:'v',t:s.st[0]},{k:'p',t:s.st[1],c:'pf'}], d:1300},
+        {items:[{k:'v',t:s.full[0]},{k:'m',t:s.full[1]},{k:'p',t:s.full[2],c:'pf'},{k:'b',t:'!',c:'bang'}], d:2600}
+      ];
+    }, function(k){
+      var s = SEP[si];
+      $('#sCap').innerHTML = k === 0 ? 'Инфинитив: <b lang="de">' + s.inf.join('') + '</b>' : k === 1 ? 'Приставка отделилась' : s.ru;
+      $('#sSay').dataset.say = s.full.join(' ') + '!';
+    });
+    $$('#sepTabs [data-i]').forEach(function(b){ b.addEventListener('click', function(){ si = +b.dataset.i; $$('#sepTabs [data-i]').forEach(function(x){ x.setAttribute('aria-pressed', x === b); }); sp.reset(); }); });
+    sp.reset();
+    whenVisible($('#sep .mach'), function(){ sp.start(); }, function(){ sp.stop(); }, .3);
+  }
+
+  /* ---------- quick checks ---------- */
+  $$('[data-qc]').forEach(function(q){
+    var fb = $('.fb', q);
+    $$('.opt', q).forEach(function(o){ o.addEventListener('click', function(){
+      var ok = o.dataset.ok === '1';
+      $$('.opt', q).forEach(function(x){ x.classList.remove('ok','bad'); if(x.dataset.ok === '1') x.classList.add('ok'); });
+      if(!ok) o.classList.add('bad');
+      fb.hidden = false; fb.className = 'fb ' + (ok ? 'okk' : 'nok');
+      fb.innerHTML = ok ? fb.dataset.yes : fb.dataset.no;
+      if(A) G.from(o, {scale:.85, duration:.5, ease:'elastic.out(1,.4)'});
+    }); });
+  });
+
+  /* ---------- sein toggle ---------- */
+  var sSeg = $('#seinSeg');
+  if(sSeg) $$('button', sSeg).forEach(function(b){ b.addEventListener('click', function(){
+    var p = +b.dataset.p;
+    $$('button', sSeg).forEach(function(x){ x.setAttribute('aria-pressed', x === b); });
+    $$('#seinCards [data-v]').forEach(function(el){ el.textContent = el.dataset.v.split('|')[p]; });
+    $$('#seinCards .card').forEach(function(c){ var d = $('.de', c); $('.say', c).dataset.say = d.textContent; });
+    if(A) G.from('#seinCards .card', {rotationX:-70, y:20, duration:.6, ease:'back.out(1.6)', stagger:.08});
+  }); });
+
+  /* ---------- politeness ---------- */
+  var POL = [
+    ['Fenster <i class="pf">auf</i>!','Fenster auf!','Окно открыть! Так кричит тренер в раздевалке.'],
+    ['Mach das Fenster <i class="pf">auf</i>!','Mach das Fenster auf!','Открой окно! Для друга нормально, но сухо.'],
+    ['Mach mal das Fenster <i class="pf">auf</i>.','Mach mal das Fenster auf.','Открой-ка окно. mal сразу убирает металл из голоса.'],
+    ['Mach doch mal das Fenster <i class="pf">auf</i>.','Mach doch mal das Fenster auf.','Ну открой окно. doch добавляет: жарко же.'],
+    ['Mach bitte das Fenster <i class="pf">auf</i>.','Mach bitte das Fenster auf.','Открой, пожалуйста, окно. Уже приличный человек.'],
+    ['Machen <i class="pr">Sie</i> bitte das Fenster <i class="pf">auf</i>.','Machen Sie bitte das Fenster auf.','Откройте, пожалуйста, окно. Так с соседом в поезде.'],
+    ['Können <i class="pr">Sie</i> bitte das Fenster aufmachen?','Können Sie bitte das Fenster aufmachen?','Можете открыть окно? Вопрос вместо приказа.'],
+    ['Könnten <i class="pr">Sie</i> bitte das Fenster aufmachen?','Könnten Sie bitte das Fenster aufmachen?','Не могли бы вы открыть окно? Уровень: немецкая бабушка в гостях.']
+  ];
+  var pIn = $('#polIn');
+  if(pIn) pIn.addEventListener('input', function(){
+    var k = +pIn.value - 1, p = POL[k];
+    $('#polL').textContent = 'Уровень ' + (k + 1) + ' из 8';
+    $('#polD').innerHTML = p[0]; $('#polR').textContent = p[2]; $('#polSay').dataset.say = p[1];
+    var m = $('#polM'); m.style.transform = 'scaleX(' + ((k + 1) / 8) + ')'; m.style.backgroundColor = k < 2 ? '#E34A21' : k < 5 ? '#D79BEA' : '#C9DA3D';
+  });
+
+  /* ---------- errors compare ---------- */
+  var ERR = [
+    {ru:['Ты','приходи','завтра'], bad:['Du','komm','morgen!'], bh:[0], good:['Komm','morgen!'], gh:[0], why:'По-русски можно сказать "ты приходи". В немецком Imperativ du не бывает.', say:'Komm morgen!'},
+    {ru:['Дай','мне','ручку'], bad:['Gibst','mir','den Stift!'], bh:[0], good:['Gib','mir','den Stift!'], gh:[0], why:'Окончание -st осталось от du gibst. Его надо срезать.', say:'Gib mir den Stift!'},
+    {ru:['Езжай','медленнее'], bad:['Fährt','langsamer!'], bh:[0], good:['Fahr','langsamer!'], gh:[0], why:'Две ошибки сразу: умлаут и окончание -t. Убираем оба.', say:'Fahr langsamer!'},
+    {ru:['Проходите,','пожалуйста'], bad:['Sie','kommen','bitte','rein!'], bh:[0,1], good:['Kommen','Sie','bitte','rein!'], gh:[0,1], why:'С Sie порядок обратный: сначала глагол, потом Sie.', say:'Kommen Sie bitte rein!'},
+    {ru:['Позвони','мне'], bad:['Anruf','mich!'], bh:[0], good:['Ruf','mich','an!'], gh:[0,2], why:'Приставка an отделяется и уезжает в самый конец.', say:'Ruf mich an!'},
+    {ru:['Будь','осторожен'], bad:['Bist','vorsichtig!'], bh:[0], good:['Sei','vorsichtig!'], gh:[0], why:'У sein своя форма. Никаких bist: Sei!', say:'Sei vorsichtig!'},
+    {ru:['Садитесь'], bad:['Setzen!'], bh:[0], good:['Setzen','Sie','sich!'], gh:[1,2], why:'Без Sie звучит как строгий учитель в 1975 году. Вежливо: Setzen Sie sich! И sich не забудь, глагол возвратный.', say:'Setzen Sie sich!'}
+  ];
+  var cNav = $('#cmpNav'), ci = 0, cAuto = null, cTouched = false;
+  function lane(el, words, hits){ el.innerHTML = words.map(function(w, i){ return '<span class="' + (hits && hits.indexOf(i) > -1 ? 'hit' : '') + '">' + esc(w) + '</span>'; }).join(''); }
+  function showErr(k){
+    ci = k; var d = ERR[k];
+    $$('button', cNav).forEach(function(b, i){ b.setAttribute('aria-pressed', i === k); });
+    lane($('#cRu'), d.ru); lane($('#cBad'), d.bad, d.bh); lane($('#cGood'), d.good, d.gh);
+    $('#cWhy').textContent = d.why; $('#cSay').dataset.say = d.say;
+    if(A){
+      var tl = G.timeline();
+      tl.from('#cRu span', {y:24, rotation:-4, duration:.4, ease:'back.out(2)', stagger:.06})
+        .from('#cBad span', {y:24, rotation:4, duration:.4, ease:'back.out(2)', stagger:.06}, '+=.15')
+        .from('#cBad span.hit', {x:-6, duration:.08, repeat:5, yoyo:true, ease:'none'})
+        .from('#cGood span', {y:24, scale:.7, duration:.45, ease:'back.out(2.2)', stagger:.07}, '+=.15');
+    }
+  }
+  if(cNav){
+    cNav.innerHTML = ERR.map(function(_, i){ return '<button type="button" aria-pressed="false" aria-label="Ошибка ' + (i+1) + '">' + (i+1) + '</button>'; }).join('');
+    $$('button', cNav).forEach(function(b, i){ b.addEventListener('click', function(){ cTouched = true; clearInterval(cAuto); cAuto = null; showErr(i); }); });
+    showErr(0);
+    if(A) whenVisible($('#cmp'), function(){ if(cTouched || cAuto) return; cAuto = setInterval(function(){ showErr((ci + 1) % ERR.length); }, 5200); }, function(){ clearInterval(cAuto); cAuto = null; }, .4);
+  }
+
+  /* ---------- exercises ---------- */
+  var EX = [
+    {t:'choice', type:'Выбери', q:'<span lang="de">du nimmst</span> → ?', o:['Nimm!','Nimmst!','Nehm!'], a:0, say:'Nimm!', ex:'Убираем du и -st. Гласная i из du nimmst остаётся: <b lang="de">Nimm!</b>'},
+    {t:'choice', type:'Выбери', q:'Незнакомцу на улице: "Подождите, пожалуйста!"', o:['Warte bitte!','Warten Sie bitte!','Sie warten bitte!'], a:1, say:'Warten Sie bitte!', ex:'С незнакомым человеком Sie. Глагол первым, Sie после: <b lang="de">Warten Sie bitte!</b>'},
+    {t:'input', type:'Впиши', q:'<span lang="de">du fährst</span> → ___!', a:['fahr','fahre'], say:'Fahr!', ex:'Умлаут из du fährst уходит: <b lang="de">Fahr!</b> Вариант Fahre! тоже верный, но звучит книжно.'},
+    {t:'input', type:'Впиши', q:'<span lang="de">ihr lest</span> → ___!', a:['lest'], say:'Lest!', ex:'Для ihr просто убираем ihr. Всё остальное не трогаем: <b lang="de">Lest!</b>'},
+    {t:'build', type:'Собери', q:'Позвони мне завтра!', o:['an','Ruf','morgen','mich'], a:['ruf mich morgen an'], say:'Ruf mich morgen an!', ex:'Глагол первым, приставка an в самый конец: <b lang="de">Ruf mich morgen an!</b>'},
+    {t:'find', type:'Найди ошибку', q:'Нажми на лишнее слово', o:['Du','hilf','mir','bitte!'], a:0, say:'Hilf mir bitte!', ex:'В Imperativ du не говорят. Правильно: <b lang="de">Hilf mir bitte!</b>'},
+    {t:'choice', type:'Выбери', q:'Детям в классе: "Ребята, тише!"', o:['Seid leise!','Sind leise!','Seien leise!'], a:0, say:'Seid leise!', ex:'Для ihr у sein форма <b lang="de">Seid!</b> А Seien бывает только с Sie: Seien Sie leise!'},
+    {t:'input', type:'Впиши', q:'<span lang="de">du arbeitest</span> → ___!', a:['arbeite'], say:'Arbeite!', ex:'Основа на -t, поэтому -e остаётся: <b lang="de">Arbeite!</b>'},
+    {t:'build', type:'Собери', q:'Откройте, пожалуйста, окно (вежливо, Sie)', o:['das Fenster','Sie','Öffnen','bitte'], a:['öffnen sie bitte das fenster','öffnen sie das fenster bitte'], say:'Öffnen Sie bitte das Fenster.', ex:'Сначала глагол, потом Sie, потом всё остальное: <b lang="de">Öffnen Sie bitte das Fenster.</b>'},
+    {t:'choice', type:'Вежливость', q:'Какой вариант вежливее всего?', o:['Mach das Fenster auf!','Mach mal das Fenster auf.','Könnten Sie bitte das Fenster aufmachen?'], a:2, say:'Könnten Sie bitte das Fenster aufmachen?', ex:'Вопрос с <b lang="de">Könnten Sie bitte</b> самый вежливый. Голый Imperativ звучит как команда, даже с mal.'}
+  ];
+  var res = [];
+  var xl = $('#xlist');
+  function norm(s){ return s.toLowerCase().replace(/[!.?,]/g, '').replace(/\s+/g, ' ').trim(); }
+  function score(){
+    var done = res.filter(function(x){ return x !== undefined; }).length, ok = res.filter(Boolean).length;
+    $('#scDone').textContent = done; $('#scOk').textContent = ok + ' верно';
+    if(done === EX.length){
+      var f = $('#finish'); f.hidden = false; $('#fnBig').textContent = ok + '/10';
+      $('#fnMsg').textContent = ok >= 9 ? 'Девять из десяти и выше. Таблички тебя больше не пугают.' : ok >= 6 ? 'Хорошо. Перечитай мины и порядок с Sie, там все и падают.' : 'Нормально для первого раза. Пролистай итог и попробуй ещё раз.';
+      if(A) G.from(f, {y:40, scale:.94, duration:.7, ease:'back.out(1.6)'});
+    }
+  }
+  function verdict(card, i, ok, given){
+    if(res[i] === undefined){ res[i] = ok; score(); }
+    var fb = $('.fb', card); fb.hidden = false; fb.className = 'fb ' + (ok ? 'okk' : 'nok');
+    fb.innerHTML = (ok ? '<b>Верно.</b> ' : '<b>Не совсем.</b> ') + EX[i].ex + ' <button class="say" type="button" style="display:inline-grid;vertical-align:middle;margin-left:6px;width:36px;height:36px" data-say="' + esc(EX[i].say) + '" aria-label="Озвучить ответ"><svg><use href="#spk"/></svg></button>';
+  }
+  function build(){
+    res = []; $('#finish').hidden = true; score();
+    xl.innerHTML = EX.map(function(e, i){
+      var body = '';
+      if(e.t === 'choice') body = '<div class="opts" lang="de">' + e.o.map(function(o, j){ return '<button class="opt" type="button" data-j="' + j + '">' + esc(o) + '</button>'; }).join('') + '</div>';
+      if(e.t === 'input') body = '<form class="inp"><input type="text" lang="de" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Ответ" placeholder="Твой ответ"><button class="btn" type="submit">Проверить</button></form>';
+      if(e.t === 'build') body = '<div class="ans" lang="de"></div><div class="pool" lang="de">' + e.o.map(function(o){ return '<button class="chip" type="button">' + esc(o) + '</button>'; }).join('') + '</div><div class="row"><button class="btn" type="button" data-chk>Проверить</button><button class="btn out" type="button" data-clr>Сбросить</button></div>';
+      if(e.t === 'find') body = '<div class="opts" lang="de">' + e.o.map(function(o, j){ return '<button class="opt" type="button" data-j="' + j + '">' + esc(o) + '</button>'; }).join('') + '</div>';
+      return '<div class="xc" data-i="' + i + '"><div class="top2"><span class="type">' + e.type + '</span><span class="nb">' + (i+1) + '/10</span></div><p class="q">' + e.q + '</p>' + body + '<p class="fb" hidden></p></div>';
+    }).join('');
+    $$('.xc', xl).forEach(function(card){
+      var i = +card.dataset.i, e = EX[i];
+      if(e.t === 'choice' || e.t === 'find'){
+        $$('.opt', card).forEach(function(o){ o.addEventListener('click', function(){
+          var j = +o.dataset.j, ok = j === e.a;
+          $$('.opt', card).forEach(function(x){ x.classList.remove('ok','bad'); });
+          $$('.opt', card)[e.a].classList.add('ok'); if(!ok) o.classList.add('bad');
+          verdict(card, i, ok);
+          if(A) G.from(o, {scale:.85, duration:.5, ease:'elastic.out(1,.4)'});
+        }); });
+      }
+      if(e.t === 'input'){
+        $('form', card).addEventListener('submit', function(ev){
+          ev.preventDefault(); var v = norm($('input', card).value); if(!v) return;
+          var ok = e.a.indexOf(v) > -1; verdict(card, i, ok);
+          $('input', card).style.borderColor = ok ? '#C9DA3D' : '#E34A21';
+        });
+      }
+      if(e.t === 'build'){
+        var ans = $('.ans', card), pool = $('.pool', card);
+        card.addEventListener('click', function(ev){
+          var c = ev.target.closest('.chip'); if(!c) return;
+          (c.parentNode === pool ? ans : pool).appendChild(c);
+          if(A) G.from(c, {scale:.6, duration:.35, ease:'back.out(2)'});
+        });
+        $('[data-clr]', card).addEventListener('click', function(){ $$('.chip', ans).forEach(function(c){ pool.appendChild(c); }); });
+        $('[data-chk]', card).addEventListener('click', function(){
+          var v = norm($$('.chip', ans).map(function(c){ return c.textContent; }).join(' ')); if(!v) return;
+          verdict(card, i, e.a.indexOf(v) > -1);
+        });
+      }
+    });
+  }
+  if(xl){ build(); $('#again').addEventListener('click', function(){ build(); $('#ex').scrollIntoView({behavior: reduce ? 'auto' : 'smooth'}); }); }
+
+  /* ---------- ad: lesson simulator ---------- */
+  var les = $('#les');
+  if(les) $$('.seg button', les).forEach(function(b){ b.addEventListener('click', function(){
+    var on = b.dataset.t === '1';
+    $$('.seg button', les).forEach(function(x){ x.setAttribute('aria-pressed', x === b); });
+    $$('li', les).forEach(function(li){ var r = $('.ru', li); r.textContent = on || li.dataset.known ? r.dataset.ru : '· · ·'; });
+    var n = on ? 7 : 2;
+    $('#lesN').textContent = n + ' из 7';
+    var m = $('#lesM'); m.style.transform = 'scaleX(' + (n / 7) + ')'; m.style.backgroundColor = on ? '#C9DA3D' : '#D79BEA';
+    if(A && on) G.from($$('li:not([data-known]) .ru', les), {y:10, duration:.4, ease:'back.out(2)', stagger:.06});
+  }); });
+
+  /* ---------- ad: minutes bridge ---------- */
+  var mins = $('#mins');
+  function plural(n){ var a = n % 10, b = n % 100; return (a === 1 && b !== 11) ? 'минуту' : (a >= 2 && a <= 4 && (b < 12 || b > 14)) ? 'минуты' : 'минут'; }
+  if(mins) whenVisible($('#platform'), function(){ var m = Math.round((Date.now() - t0) / 60000); if(m >= 5 && m <= 120) mins.textContent = m + ' ' + plural(m); }, null, .3);
+
+  /* ---------- ad: my mistakes scene ---------- */
+  var es = $('#errScene');
+  if(es){
+    var eA = $('#eA'), eB = $('#eB'), eC = $('#eC'), eN = $('#eN'), eL = $('#eList'), eT = [];
+    function eReset(){ [eA,eB,eC].forEach(function(x){ x.classList.remove('ok','bad'); }); eN.textContent = '0'; eL.innerHTML = ''; }
+    function eRun(){
+      eReset();
+      eT.push(setTimeout(function(){ eC.classList.add('bad'); if(A) G.from(eC, {x:-6, duration:.08, repeat:5, yoyo:true}); }, 700));
+      eT.push(setTimeout(function(){ eB.classList.add('ok'); eL.innerHTML = '<div class="mini" lang="de"><span>Sprechen Sie bitte langsamer!</span><span lang="ru">ошибка</span></div>'; eN.textContent = '1'; if(A) G.from('#eList .mini', {y:-70, scale:.6, rotation:-6, duration:.7, ease:'back.out(1.6)'}); }, 1700));
+      eT.push(setTimeout(function(){ var mi = $('.mini', eL); if(!mi) return; mi.classList.add('fixed'); mi.lastChild.textContent = 'повторено'; }, 3800));
+      eT.push(setTimeout(function(){ var mi = $('.mini', eL); if(A && mi) G.to(mi, {x:40, scale:.6, duration:.4, ease:'power2.in', onComplete:function(){ eL.innerHTML = ''; eN.textContent = '0'; }}); else { eL.innerHTML = ''; eN.textContent = '0'; } }, 5200));
+    }
+    if(A){ var eI = null; whenVisible(es, function(){ if(eI) return; eRun(); eI = setInterval(eRun, 6400); }, function(){ clearInterval(eI); eI = null; eT.forEach(clearTimeout); eT = []; }, .4); }
+    else { eC.classList.add('bad'); eB.classList.add('ok'); eN.textContent = '1'; eL.innerHTML = '<div class="mini" lang="de"><span>Sprechen Sie bitte langsamer!</span><span lang="ru">ошибка</span></div>'; }
+  }
+
+  /* ---------- videos ---------- */
+  var pio = 'IntersectionObserver' in window ? new IntersectionObserver(function(es){ es.forEach(function(en){ if(en.isIntersecting){ var v = en.target; if(v.dataset.poster) v.poster = v.dataset.poster; pio.unobserve(v); } }); }, {rootMargin:'900px 0px'}) : null;
+  $$('video.vid').forEach(function(v){ v.muted = true; pio ? pio.observe(v) : (v.poster = v.dataset.poster); });
+  $$('video.vid').forEach(function(v){
+    if(reduce) return;
+    whenVisible(v, function(){ try{ v.muted = true; v.preload = 'auto'; var p = v.play(); p && p.catch(function(){}); }catch(e){} }, function(){ try{ v.pause(); }catch(e){} });
+  });
+
+  /* ---------- dock ---------- */
+  var dock = $('#dock'), priceSec = $('#price');
+  if(dock && priceSec && 'IntersectionObserver' in window){
+    var pastHero = false, atPrice = false;
+    function dk(){ var s = pastHero && !atPrice; dock.classList.toggle('show', s); dock.setAttribute('aria-hidden', !s); $('a', dock).tabIndex = s ? 0 : -1; }
+    new IntersectionObserver(function(es){ es.forEach(function(en){ pastHero = !en.isIntersecting && en.boundingClientRect.top < 0; dk(); }); }).observe($('.hero'));
+    new IntersectionObserver(function(es){ es.forEach(function(en){ atPrice = en.isIntersecting; dk(); }); }).observe(priceSec);
+  }
+
+  if(G){ window.addEventListener('load', function(){ ScrollTrigger.refresh(); }); if(document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ ScrollTrigger.refresh(); }); }
+}
+if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', kommInit); else kommInit();
+</script>
+
+</body>
+</html>
