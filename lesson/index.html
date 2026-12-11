@@ -536,6 +536,77 @@ section{position:relative;padding-block:56px;scroll-margin-top:70px}
 footer{padding:40px 0 110px;color:var(--mute);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
+/* ---------- word reveal ---------- */
+.wm{display:inline-block;clip-path:inset(-.45em -.5em -.16em -.5em)}
+.wi{display:inline-block;will-change:transform}
+
+/* ---------- who: three addressees ---------- */
+.who{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 16px}
+@media (min-width:760px){.who{gap:14px}}
+.wc{border-radius:var(--r);padding:12px 8px 14px;display:flex;flex-direction:column;align-items:center;text-align:center;transition:translate .3s,box-shadow .3s}
+.wc:hover{translate:0 -4px;box-shadow:0 14px 30px -18px rgba(60,20,70,.4)}
+@media (min-width:760px){.wc{padding:22px 18px 24px}}
+.wc.lil{background:var(--lil)} .wc.lime{background:var(--lime)} .wc.ink{background:var(--ink);color:#fff}
+.wc .bub{position:relative;background:#fff;color:var(--ink);border-radius:16px;padding:8px 10px;font:700 clamp(13px,3.3vw,26px)/1.1 var(--f);letter-spacing:-.02em;transform-origin:50% 100%;max-width:100%;white-space:nowrap}
+@media (max-width:420px){.wc .bub{padding:7px 7px}}
+.wc .bub::after{content:"";position:absolute;left:50%;bottom:-7px;width:14px;height:14px;background:#fff;transform:translateX(-50%) rotate(45deg);border-radius:3px}
+.wc .ppl{width:min(100%,150px);height:auto;margin-top:14px;transform-origin:50% 100%}
+.wc .pg{fill:var(--ink)} .wc.ink .pg{fill:#fff} .wc .tie{fill:var(--org)} .wc .col{stroke:var(--ink);stroke-width:3}
+.wc b{font:700 clamp(18px,4.6vw,26px)/1 var(--f);margin-top:10px;letter-spacing:-.02em}
+.wc span{font-size:clamp(12px,3.2vw,15px);line-height:1.25;margin-top:4px;color:var(--ink2)}
+.wc.ink span{color:#d7d0d9}
+
+/* ---------- morph: mines ---------- */
+.morph{display:grid;gap:12px}
+@media (min-width:900px){.morph{grid-template-columns:1fr 1fr}}
+.mrow{border-radius:var(--r);padding:22px 22px 18px;overflow:hidden;min-height:clamp(150px,30vw,230px);display:flex;flex-direction:column;justify-content:space-between}
+.mrow.lime{background:var(--lime)} .mrow.org{background:var(--org);color:#fff}
+.mw{margin:0;font:700 clamp(46px,13vw,104px)/1 var(--f);letter-spacing:-.05em;white-space:nowrap}
+.ml{display:inline-block;position:relative;vertical-align:baseline}
+.ml.du{margin-right:.22em;color:inherit;opacity:.55}
+.ml.st{color:var(--org)} .mrow.org .ml.st{color:var(--lime)}
+.ml.vv{background:#fff;border-radius:.12em;padding:0 .04em}
+.ml.bang{display:none}
+.morph.live .ml.bang{display:inline-block} .morph.live .mfin{display:none}
+.mfin{font-size:.5em;letter-spacing:-.03em}
+.ml.uml{padding-top:0}
+.ml.uml i{position:absolute;top:.16em;width:.12em;height:.12em;border-radius:50%;background:currentColor}
+.ml.uml .d1{left:.12em} .ml.uml .d2{left:.36em}
+.mcap{margin:14px 0 0;display:flex;align-items:center;gap:8px;font:600 15px/1.3 var(--f)}
+.mcap .ic{width:20px;height:20px}
+
+/* ---------- arbeit ---------- */
+.arb{background:var(--lil);border-radius:var(--r);padding:22px;overflow:hidden;margin:0 0 14px;display:grid;gap:16px;align-items:center;transition:background-color .5s}
+@media (min-width:900px){.arb{grid-template-columns:1.1fr .9fr;padding:30px 34px}}
+.arb.verb{background:var(--org);color:#fff}
+.aw{margin:0;font:700 clamp(52px,15vw,120px)/1 var(--f);letter-spacing:-.05em;white-space:nowrap}
+.aw span{display:inline-block}
+.aw .ae{color:var(--lime);background:var(--ink);border-radius:.14em;padding:0 .06em;margin-left:.02em}
+.arb.live:not(.verb) .ae,.arb.live:not(.verb) .ax{visibility:hidden}
+.acap{display:grid;gap:10px}
+.acap>span{display:flex;gap:12px;align-items:center;background:rgba(255,255,255,.75);color:var(--ink);border-radius:18px;padding:12px 14px;font-size:15px;line-height:1.35;transition:opacity .4s,translate .4s}
+.acap .ic{flex:none;width:22px;height:22px}
+.arb.live .av{opacity:.35} .arb.live.verb .av{opacity:1;translate:0 -2px} .arb.live.verb .an{opacity:.35}
+
+/* ---------- politeness wave ---------- */
+.wave{display:flex;align-items:center;gap:4px;height:76px}
+.wave i{flex:1;height:100%;border-radius:99px;background:var(--org);transform-origin:50% 50%;transition:background-color .35s}
+
+/* ---------- decision tree ---------- */
+.tree{background:#fff;border-radius:var(--r);padding:22px 10px 24px;margin:0 0 12px;display:flex;flex-direction:column;align-items:center}
+@media (min-width:760px){.tree{padding:34px 30px}}
+.tq{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;border-radius:999px;padding:12px 20px;font:700 clamp(17px,4.6vw,24px)/1 var(--f);letter-spacing:-.02em}
+.tq .ic{width:22px;height:22px}
+.tree i.trunk,.tree i.stem{display:block;width:3px;height:26px;background:var(--ink);border-radius:2px;transform-origin:50% 0}
+.tbr{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;width:100%}
+.tbar{position:absolute;top:0;left:16.66%;right:16.66%;height:3px;background:var(--ink);border-radius:2px}
+.br{display:flex;flex-direction:column;align-items:center;text-align:center}
+.tn{display:flex;flex-direction:column;align-items:center;gap:6px;background:var(--bg);border-radius:18px;padding:10px 8px;font:600 clamp(12px,3.3vw,16px)/1.2 var(--f);width:100%}
+.tn .ic{width:22px;height:22px}
+.tr{border-radius:18px;padding:12px 4px;font:700 clamp(14px,3.8vw,34px)/1.05 var(--f);letter-spacing:-.03em;width:100%;white-space:nowrap}
+.tr.lil{background:var(--lil)} .tr.lime{background:var(--lime)} .tr.ink{background:var(--ink);color:#fff}
+.tr.ink .pr{color:var(--ink)}
+
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition-duration:.01s!important;scroll-behavior:auto!important}
 }
@@ -744,6 +815,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <h2 class="h">Как он собирается. <em>Три формы</em></h2>
       <p class="p">Imperativ бывает для трёх адресатов: <b>ты (du), вы-компания (ihr) и вы-вежливо (Sie).</b> Берёшь обычный глагол в настоящем времени и чуть-чуть его ломаешь. Смотри, как.</p>
     </div>
+    <div class="who" id="who">
+      <div class="wc lil"><div class="bub" lang="de">Komm!</div><svg class="ppl" viewBox="0 0 120 112" aria-hidden="true"><g class="pg"><circle cx="60" cy="36" r="19"/><path d="M28 112v-24a32 32 0 0 1 64 0v24z"/></g></svg><b>du</b><span>одному, на&nbsp;ты</span></div>
+      <div class="wc lime"><div class="bub" lang="de">Komm<i class="e">t</i>!</div><svg class="ppl" viewBox="0 0 120 112" aria-hidden="true"><g class="pg" opacity=".55"><circle cx="30" cy="44" r="14"/><path d="M8 112v-22a22 22 0 0 1 44 0v22z"/><circle cx="90" cy="44" r="14"/><path d="M68 112v-22a22 22 0 0 1 44 0v22z"/></g><g class="pg"><circle cx="60" cy="38" r="16"/><path d="M34 112v-24a26 26 0 0 1 52 0v24z"/></g></svg><b>ihr</b><span>компании, на&nbsp;ты</span></div>
+      <div class="wc ink"><div class="bub" lang="de">Komm<i class="e">en</i> <i class="pr">Sie</i>!</div><svg class="ppl" viewBox="0 0 120 112" aria-hidden="true"><g class="pg"><circle cx="60" cy="36" r="19"/><path d="M28 112v-24a32 32 0 0 1 64 0v24z"/></g><path class="tie" d="M60 78l-7 9 7 25 7-25z"/><path class="col" d="M48 70l12 10 12-10" fill="none"/></svg><b>Sie</b><span>на вы, вежливо</span></div>
+    </div>
     <div class="legend" aria-label="Цвета на сайте">
       <span><i class="e">-st</i> окончание</span>
       <span><i class="v">i</i> гласная поменялась</span>
@@ -844,7 +920,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <section id="mines">
   <div class="wrap">
     <div class="head"><h2 class="h">Две мины <em>в du-форме</em></h2></div>
-    <div class="g2">
+    <div class="morph" id="morph">
+      <div class="mrow lime"><p class="mw" lang="de" aria-label="du gibst, Imperativ Gib!"><span class="ml du">du</span><span class="ml cap">g</span><span class="ml vv">i</span><span class="ml">b</span><span class="ml st">st</span><span class="ml bang">!</span><span class="mfin"> → Gib!</span></p><p class="mcap"><svg class="ic"><use href="#i-mine"/></svg> Гласная i остаётся</p></div>
+      <div class="mrow org"><p class="mw" lang="de" aria-label="du fährst, Imperativ Fahr!"><span class="ml du">du</span><span class="ml cap">f</span><span class="ml uml">a<i class="d1"></i><i class="d2"></i></span><span class="ml">hr</span><span class="ml st">st</span><span class="ml bang">!</span><span class="mfin"> → Fahr!</span></p><p class="mcap"><svg class="ic"><use href="#i-mine"/></svg> Точки умлаута падают</p></div>
+    </div>
+    <div class="g2" style="margin-top:12px">
       <div class="card lime hov">
         <h3 class="h3">Первая мина. <em>e меняется на i</em></h3>
         <p class="p sm" style="color:var(--ink2)">Если в du-форме гласная поменялась с e на i или ie, в Imperativ она так и остаётся. Глагол уже один раз мутировал. Обратно он не хочет.</p>
@@ -878,6 +958,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="head split">
       <h2 class="h">Когда на конце <em>остаётся -e</em></h2>
       <p class="p">Попробуй сказать <b lang="de">Arbeit!</b> без e. Получилось существительное, работа. Немцы тоже так подумали. Поэтому в трёх случаях <b>-e на конце остаётся.</b></p>
+    </div>
+    <div class="arb" id="arb">
+      <p class="aw" lang="de" aria-label="Arbeit и Arbeite!"><span class="ab">Arbeit</span><span class="ae">e</span><span class="ax">!</span></p>
+      <div class="acap"><span class="an"><svg class="ic"><use href="#i-briefcase"/></svg><span><b lang="de">Arbeit</b> работа. Это существительное.</span></span><span class="av"><svg class="ic"><use href="#i-zap"/></svg><span><b lang="de">Arbeite!</b> работай! Это уже приказ.</span></span></div>
     </div>
     <div class="g3">
       <div class="card"><span class="num">01</span><h3 class="h3" style="padding-right:56px">Основа на <em>-t</em> или <em>-d</em></h3>
@@ -983,6 +1067,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           <p class="lvl" id="polL">Уровень 1 из 8</p>
           <div class="ex" style="margin-top:10px"><button class="say" type="button" id="polSay" data-say="Fenster auf!" aria-label="Озвучить"><svg><use href="#spk"/></svg></button><div><p class="de" lang="de" id="polD">Fenster <i class="pf">auf</i>!</p><p class="ru" id="polR">Окно открыть! Так кричит тренер в раздевалке.</p></div></div>
         </div>
+        <div class="wave" id="polW" aria-hidden="true"></div>
         <div>
           <div class="meter" aria-hidden="true"><i id="polM" style="transform:scaleX(.125)"></i></div>
           <input class="range" id="polIn" type="range" min="1" max="8" value="1" step="1" aria-label="Уровень вежливости">
@@ -1002,6 +1087,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     </div>
   </div>
 </section>
+
+<div class="ribbon" aria-hidden="true">
+  <svg viewBox="0 0 1200 220" preserveAspectRatio="none">
+    <path id="rb4" d="M-40,90 C200,190 430,180 640,100 S990,30 1240,140" fill="none" stroke="#73B1F7" stroke-width="62" stroke-linecap="round"/>
+    <text dy="10"><textPath href="#rb4" class="rbt" startOffset="0">bitte · mal · doch · einfach · Komm doch mal! · Setz dich bitte! · bitte · mal · doch · einfach · Komm doch mal! · Setz dich bitte!</textPath></text>
+  </svg>
+</div>
 
 <!-- ERRORS -->
 <section id="errors">
@@ -1042,6 +1134,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <section id="sum">
   <div class="wrap">
     <div class="head"><h2 class="h">Итог. <em>Три формы и две мины</em></h2></div>
+    <div class="tree" id="tree">
+      <div class="tq"><svg class="ic"><use href="#i-route"/></svg> Кому говоришь?</div>
+      <i class="trunk"></i>
+      <div class="tbr"><i class="tbar"></i>
+        <div class="br"><i class="stem"></i><div class="tn"><svg class="ic"><use href="#i-user"/></svg>Одному, на&nbsp;ты</div><i class="stem"></i><div class="tr lil" lang="de">Komm!</div></div>
+        <div class="br"><i class="stem"></i><div class="tn"><svg class="ic"><use href="#i-users"/></svg>Компании, на&nbsp;ты</div><i class="stem"></i><div class="tr lime" lang="de">Komm<i class="e">t</i>!</div></div>
+        <div class="br"><i class="stem"></i><div class="tn"><svg class="ic"><use href="#i-handshake"/></svg>На вы</div><i class="stem"></i><div class="tr ink" lang="de">Kommen <i class="pr">Sie</i>!</div></div>
+      </div>
+    </div>
     <div class="cheat">
       <div class="card lil hov"><div class="kind">du</div><p class="big" lang="de">Komm!</p><p>du-форма без <b>du</b> и без <b class="e">-st</b>. Гласная <i class="v">i</i> остаётся, умлаут уходит, после -t и -d добавь -e.</p></div>
       <div class="card lime hov"><div class="kind">ihr</div><p class="big" lang="de">Komm<i class="e">t</i>!</p><p>ihr-форма, только без <b>ihr</b>. Больше ничего не трогаешь.</p></div>
@@ -1155,9 +1256,32 @@ function kommInit(){
     links.forEach(function(a){ var s = $(a.getAttribute('href')); if(s) io.observe(s); });
   }
 
+  /* ---------- word reveal ---------- */
+  function mask(node){ var m = document.createElement('span'), w = document.createElement('span'); m.className = 'wm'; w.className = 'wi'; m.appendChild(w); w.appendChild(node); return m; }
+  function splitWords(root){
+    var out = [];
+    (function walk(node){
+      Array.prototype.slice.call(node.childNodes).forEach(function(ch){
+        if(ch.nodeType === 3){
+          var frag = document.createDocumentFragment();
+          ch.textContent.split(/(\s+)/).forEach(function(t){
+            if(!t) return;
+            if(/^\s+$/.test(t)){ frag.appendChild(document.createTextNode(t)); return; }
+            var m = mask(document.createTextNode(t)); frag.appendChild(m); out.push(m.firstChild);
+          });
+          node.replaceChild(frag, ch);
+        } else if(ch.nodeType === 1){
+          if(ch.classList.contains('tm') || ch.classList.contains('n')){ var ph = document.createElement('span'); node.replaceChild(ph, ch); var m = mask(ch); node.replaceChild(m, ph); out.push(m.firstChild); }
+          else walk(ch);
+        }
+      });
+    })(root);
+    return out;
+  }
+
   /* ---------- hero + generic reveals ---------- */
   if(A){
-    G.from('#heroT', {y:40, duration:1, ease:'power3.out'});
+    G.from(splitWords($('#heroT')), {yPercent:120, rotation:6, duration:.9, ease:'power3.out', stagger:.05});
     G.from('.hero .stk', {scale:0, rotation:-30, duration:.7, ease:'back.out(2)', stagger:.12, delay:.3});
     G.from('.circ', {y:-90, scale:.55, rotation:function(i){ return [-14,12,-8][i]; }, duration:1.1, ease:'back.out(1.5)', stagger:.14, onComplete:function(){
       var fl = G.to('.circ', {y:'+=12', duration:2.6, ease:'sine.inOut', yoyo:true, repeat:-1, stagger:.5});
@@ -1168,8 +1292,11 @@ function kommInit(){
       tw.pause();
       whenVisible(rb, function(){ tw.play(); }, function(){ tw.pause(); }, 0);
     });
-    $$('section .h').forEach(function(h){ if(h.id === 'heroT') return; G.from(h, {y:46, duration:.9, ease:'power3.out', scrollTrigger:{trigger:h, start:'top 92%', once:true}}); });
-    ScrollTrigger.batch('.g4>.card, .g3>.card, .g2>.card, .signs>.flip, .deck>.flip, .board>.plate, .night li, .inside .card, .gal .shot, .mods .mod, .cheat .card, .exm, .pcount div, .stat, .price, .parts .card, .gem div, .faq details', {
+    $$('section .h').forEach(function(h){ G.from(splitWords(h), {yPercent:120, rotation:5, duration:.8, ease:'power3.out', stagger:.045, scrollTrigger:{trigger:h, start:'top 90%', once:true}}); });
+    G.to('#circles', {yPercent:-14, ease:'none', scrollTrigger:{trigger:'.hero', start:'top top', end:'bottom top', scrub:true}});
+    $$('.mock img').forEach(function(im){ G.fromTo(im, {y:12}, {y:-12, ease:'none', scrollTrigger:{trigger:im.parentNode, start:'top bottom', end:'bottom top', scrub:true}}); });
+    ScrollTrigger.batch('.board>.plate', {start:'top 92%', once:true, onEnter:function(b){ G.from(b, {rotation:function(i){ return i % 2 ? 12 : -14; }, y:-24, transformOrigin:'50% 0%', duration:1.5, ease:'elastic.out(1,.4)', stagger:.1}); }});
+    ScrollTrigger.batch('.g4>.card, .g3>.card, .g2>.card, .signs>.flip, .deck>.flip, .night li, .inside .card, .gal .shot, .mods .mod, .cheat .card, .exm, .pcount div, .stat, .price, .parts .card, .gem div, .faq details', {
       start:'top 92%', once:true,
       onEnter:function(b){ G.from(b, {y:56, rotation:function(i){ return i % 2 ? 1.5 : -1.5; }, duration:.85, ease:'power3.out', stagger:.08}); }
     });
@@ -1333,6 +1460,90 @@ function kommInit(){
     if(A) G.from('#seinCards .card', {rotationX:-70, y:20, duration:.6, ease:'back.out(1.6)', stagger:.08});
   }); });
 
+  /* ---------- who: three addressees ---------- */
+  var who = $('#who');
+  if(who && A){
+    var wB = $$('.bub', who), wP = $$('.ppl', who);
+    G.set(wB, {scale:0, rotation:-8}); G.set(wP, {yPercent:40, scale:.7});
+    ScrollTrigger.create({trigger:who, start:'top 85%', once:true, onEnter:function(){
+      G.timeline()
+        .to(wP, {yPercent:0, scale:1, duration:.7, ease:'back.out(1.7)', stagger:.12})
+        .to(wB, {scale:1, rotation:0, duration:.6, ease:'back.out(2.4)', stagger:.18}, '-=.35')
+        .call(function(){
+          var k = 0, iv = null;
+          function talk(){ var j = k % 3; G.to(wB[j], {scale:1.12, rotation:j % 2 ? 3 : -3, duration:.2, yoyo:true, repeat:1, ease:'power2.out'}); G.to(wP[j], {y:-8, duration:.2, yoyo:true, repeat:1, ease:'power2.out'}); k++; }
+          whenVisible(who, function(){ if(!iv) iv = setInterval(talk, 1100); }, function(){ clearInterval(iv); iv = null; }, .2);
+        });
+    }});
+  }
+
+  /* ---------- morph: du gibst -> Gib! ---------- */
+  var morph = $('#morph');
+  if(morph && A){
+    morph.classList.add('live');
+    $$('.mrow', morph).forEach(function(row, ri){
+      var mw = $('.mw', row), du = $('.du', row), st = $('.st', row), cp = $('.cap', row), bang = $('.bang', row), vv = $('.vv', row), dots = $$('.uml i', row);
+      var lo = cp.textContent, on = false, tl = null, dc = null;
+      function reset(){ cp.textContent = lo; G.set([du, st, bang, cp, mw].concat(vv ? [vv] : [], dots), {clearProps:'all'}); }
+      function run(){
+        if(!on) return;
+        reset();
+        var wB2 = bang.offsetWidth; G.set(bang, {width:0, scale:0});
+        tl = G.timeline({delay:.8});
+        tl.to(du, {yPercent:170, rotation:-28, opacity:0, duration:.45, ease:'power2.in'})
+          .to(du, {width:0, marginRight:0, duration:.3, ease:'power2.inOut'})
+          .to(st, {yPercent:170, rotation:24, opacity:0, duration:.45, ease:'power2.in'}, '+=.15')
+          .to(st, {width:0, duration:.3, ease:'power2.inOut'});
+        if(vv) tl.to(vv, {scale:1.4, rotation:-8, duration:.25, yoyo:true, repeat:1, ease:'power2.out'}, '+=.1');
+        if(dots.length) tl.to(dots, {yPercent:470, duration:.8, ease:'bounce.out', stagger:.1}, '+=.1').to(dots, {x:function(i){ return i ? 30 : -30; }, opacity:0, duration:.3});
+        tl.to(cp, {scaleY:0, duration:.15, ease:'power2.in', onComplete:function(){ cp.textContent = lo.toUpperCase(); }})
+          .to(cp, {scaleY:1, duration:.25, ease:'back.out(3)'})
+          .to(bang, {width:wB2, scale:1, duration:.5, ease:'back.out(3)'}, '-=.1')
+          .to(mw, {y:-30, opacity:0, duration:.35, ease:'power2.in', delay:2.2})
+          .call(function(){ reset(); G.from(mw, {y:30, opacity:0, duration:.35, ease:'power2.out'}); dc = G.delayedCall(.2, run); });
+      }
+      whenVisible(row, function(){ if(on) return; on = true; dc = G.delayedCall(ri * .6, run); }, function(){ on = false; if(tl) tl.kill(); if(dc) dc.kill(); reset(); }, .35);
+    });
+  }
+
+  /* ---------- Arbeit -> Arbeite! ---------- */
+  var arb = $('#arb');
+  if(arb && A){
+    arb.classList.add('live');
+    var ae = $('.ae', arb), ax = $('.ax', arb), ab = $('.ab', arb), aiv = null, aSt = 0;
+    function toVerb(){ arb.classList.add('verb'); G.fromTo(ae, {yPercent:-240, rotation:-30}, {yPercent:0, rotation:0, duration:.8, ease:'bounce.out'}); G.fromTo(ax, {scale:0}, {scale:1, duration:.45, delay:.6, ease:'back.out(3)'}); G.fromTo(ab, {x:0}, {x:-5, duration:.07, delay:.55, yoyo:true, repeat:3}); }
+    function toNoun(){ G.to([ae, ax], {yPercent:-180, opacity:0, duration:.35, ease:'power2.in', onComplete:function(){ arb.classList.remove('verb'); G.set([ae, ax], {clearProps:'all'}); }}); }
+    whenVisible(arb, function(){ if(aiv) return; aSt = 1; toVerb(); aiv = setInterval(function(){ aSt ? toNoun() : toVerb(); aSt = 1 - aSt; }, 2600); }, function(){ clearInterval(aiv); aiv = null; }, .4);
+  }
+
+  /* ---------- decision tree ---------- */
+  var tree = $('#tree');
+  if(tree && A){
+    G.timeline({scrollTrigger:{trigger:tree, start:'top 80%', once:true}})
+      .from($('.tq', tree), {scale:.5, rotation:-6, duration:.5, ease:'back.out(2)'})
+      .from($('.trunk', tree), {scaleY:0, duration:.25, ease:'none'})
+      .from($('.tbar', tree), {scaleX:0, duration:.45, ease:'power2.out'})
+      .from($$('.br > .stem:first-child', tree), {scaleY:0, duration:.22, ease:'none'})
+      .from($$('.tn', tree), {scale:.6, y:-10, duration:.45, ease:'back.out(2)', stagger:.1})
+      .from($$('.br > .stem:nth-child(3)', tree), {scaleY:0, duration:.22, ease:'none'})
+      .from($$('.tr', tree), {scale:0, rotation:function(i){ return [-10, 8, -6][i]; }, duration:.6, ease:'back.out(2.2)', stagger:.12});
+  }
+
+  /* ---------- politeness wave ---------- */
+  var wv = $('#polW'), WB = [];
+  if(wv) for(var q = 0; q < 28; q++){ var bi = document.createElement('i'); wv.appendChild(bi); WB.push(bi); }
+  var PAT = WB.map(function(_, i){ return .3 + .7 * Math.abs(Math.sin(i * 1.37) * Math.cos(i * .41)); });
+  var polK = 0;
+  function waveTo(k, jit){
+    var loud = 1 - (k / 7) * .7, col = k < 2 ? '#E34A21' : k < 5 ? '#D79BEA' : '#C9DA3D';
+    WB.forEach(function(b, i){
+      var v = Math.max(.06, PAT[i] * loud * (jit ? .65 + Math.random() * .35 : 1));
+      b.style.backgroundColor = col;
+      if(A) G.to(b, {scaleY:v, duration:jit ? .5 : .45, ease:'power2.out', delay:jit ? 0 : i * .01, overwrite:true}); else b.style.transform = 'scaleY(' + v + ')';
+    });
+  }
+  if(WB.length){ waveTo(0); if(A){ var wvI = null; whenVisible(wv, function(){ if(!wvI) wvI = setInterval(function(){ waveTo(polK, true); }, 560); }, function(){ clearInterval(wvI); wvI = null; }, .2); } }
+
   /* ---------- politeness ---------- */
   var POL = [
     ['Fenster <i class="pf">auf</i>!','Fenster auf!','Окно открыть! Так кричит тренер в раздевалке.'],
@@ -1350,6 +1561,7 @@ function kommInit(){
     $('#polL').textContent = 'Уровень ' + (k + 1) + ' из 8';
     $('#polD').innerHTML = p[0]; $('#polR').textContent = p[2]; $('#polSay').dataset.say = p[1];
     var m = $('#polM'); m.style.transform = 'scaleX(' + ((k + 1) / 8) + ')'; m.style.backgroundColor = k < 2 ? '#E34A21' : k < 5 ? '#D79BEA' : '#C9DA3D';
+    polK = k; waveTo(k);
   });
 
   /* ---------- errors compare ---------- */
